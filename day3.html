@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اليوم الثالث · Community Plugins و Dataview — دورة Obsidian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;900&family=Tajawal:wght@300;400;500;700;900&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero">
+  <span class="hero-badge">🗓️ اليوم الثالث — ساعتان</span>
+  <h1>Community Plugins<br>و أساسيات Dataview</h1>
+  <p class="hero-sub">
+    اليوم ندخل عالم الإضافات المجتمعية — حيث يتحوّل Obsidian من محرّر ملاحظات
+    إلى نظام ذكي متكامل. سنثبّت Calendar و Tasks و Dataview ونكتب أوّل استعلام حيّ.
+  </p>
+</header>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <div class="topnav-brand">دورة Obsidian</div>
+    <a href="index.html">الرئيسية</a>
+    <a href="day1.html">اليوم 1</a>
+    <a href="day2.html">اليوم 2</a>
+    <a href="day3.html" class="active">اليوم 3</a>
+    <a href="day4.html">اليوم 4</a>
+    <a href="day5.html">اليوم 5</a>
+    <a href="day6.html">اليوم 6</a>
+    <a href="day7.html">اليوم 7</a>
+  </div>
+</nav>
+
+<main>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:rgba(6,182,212,0.2);color:#67e8f9;">📘</div>
+      <div>
+        <h2 class="section-title">أولًا · الشرح المفاهيمي</h2>
+        <p class="section-subtitle">ما هي Community Plugins؟ ولماذا Dataview تحديدًا؟</p>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h2>🔹 ما هي Community Plugins؟</h2>
+      <p>
+        إضافات يطوّرها مجتمع Obsidian حول العالم — آلاف الإضافات المجانية مفتوحة المصدر،
+        تضيف قدرات خارقة للبرنامج. من إدارة المهام، لعرض الصور، إلى تشغيل مقاطع يوتيوب
+        داخل الملاحظة، إلى بناء قواعد بيانات ديناميكية (Dataview).
+      </p>
+
+      <h2>🔹 ما هو YAML Frontmatter؟</h2>
+      <p>
+        هو <strong>بيانات وصفية</strong> تضعها في <strong>رأس الملاحظة</strong> بين خطّين من ثلاث شرطات.
+        هذه البيانات قابلة للقراءة آليًا — يعني Dataview يستطيع قراءتها والبحث فيها.
+      </p>
+<pre><code>---
+title: "كتاب فرائد الأصول"
+author: "الشيخ مرتضى الأنصاري"
+type: "كتاب"
+status: "قيد القراءة"
+rating: 5
+tags: [أصول, قاعدة, تراث]
+---
+
+محتوى الملاحظة العادي يبدأ هنا...</code></pre>
+      <p>
+        تُعدّ YAML <strong>الأساس الذي يقوم عليه Dataview</strong> — بدون بيانات وصفية منظّمة،
+        لا يوجد استعلام ذكي.
+      </p>
+
+      <h2>🔹 ما هو Dataview؟</h2>
+      <p>
+        Dataview هو <strong>قاعدة البيانات الحيّة</strong> داخل Obsidian. يتيح لك كتابة استعلام
+        مثل SQL ويعرض نتائج محدّثة تلقائيًا كلما تغيّرت الملاحظات.
+      </p>
+      <p>أمثلة على ما يفعله:</p>
+      <ul>
+        <li>"اعرض لي كل الكتب التي قرأتها في 2026 ورتّبها بالتقييم"</li>
+        <li>"اعرض كل دروس الأصول التي فيها إشكال لم يُحلّ بعد"</li>
+        <li>"جدول بكل الفوائد التي وسمتها <code>#فقه/طهارة</code>"</li>
+        <li>"قائمة بكل المشاريع التي حالتها 'قيد التنفيذ'"</li>
+      </ul>
+
+      <h2>🔹 ما هو Calendar؟</h2>
+      <p>
+        إضافة تعرض تقويمًا صغيرًا في الشريط الجانبي؛ كل يوم تضغط عليه فتفتح ملاحظته اليومية مباشرة،
+        وتظهر النقاط تحت الأيام التي فيها ملاحظات يومية. تصبح الملاحظات اليومية أكثر حضورًا وسلاسة.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:rgba(6,182,212,0.2);color:#67e8f9;">⚙️</div>
+      <div>
+        <h2 class="section-title">ثانيًا · التطبيق العملي خطوة بخطوة</h2>
+        <p class="section-subtitle">تثبيت الإضافات الأهم لنظامك</p>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h3>🔓 أ. تفعيل Community Plugins</h3>
+      <ol class="steps-list">
+        <li>افتح Settings → من القائمة اختر <strong>Community plugins</strong></li>
+        <li>اضغط على زر <strong>Turn on community plugins</strong></li>
+        <li>اقبل رسالة التنبيه الأمني (إنها إضافات خارجية)</li>
+        <li>ستظهر لك واجهة البحث عن الإضافات</li>
+      </ol>
+
+      <h3>📦 ب. تثبيت الإضافات الأساسية</h3>
+      <p>من شاشة Community plugins، اضغط على <strong>Browse</strong>، وثبّت الإضافات التالية واحدة واحدة:</p>
+      <ol class="steps-list">
+        <li><strong>Calendar</strong> — ابحث عنها → Install → Enable</li>
+        <li><strong>Dataview</strong> — ابحث عنها → Install → Enable</li>
+        <li><strong>Tasks</strong> — ابحث عنها → Install → Enable</li>
+        <li><strong>Templater</strong> — ابحث عنها → Install → Enable (قوالب متقدّمة أكثر من المدمج)</li>
+        <li><strong>Natural Language Dates</strong> — Install → Enable (لكتابة @tomorrow مثلًا)</li>
+        <li><strong>Advanced Tables</strong> — Install → Enable (للجداول)</li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/09-community-plugins.svg" alt="متصفح Community Plugins في Obsidian">
+        <figcaption>🌐 Community plugins → Browse — ابحث عن كل إضافة واضغط Install ثم Enable</figcaption>
+      </figure>
+
+      <div class="info-box tip">
+        <div class="info-box-title">💡 قاعدة ذهبية</div>
+        <strong>لا تثبّت إضافة إلا إذا كنت متأكدًا أنك ستستخدمها خلال أسبوع</strong>.
+        كثرة الإضافات غير المستخدمة تبطئ البرنامج وتشوّش الواجهة.
+      </div>
+
+      <h3>📅 ج. إعداد Calendar</h3>
+      <ol class="steps-list">
+        <li>بعد تفعيل Calendar، ستظهر أيقونة تقويم في الشريط الجانبي الأيمن</li>
+        <li>اضغط عليها — سيظهر تقويم الشهر الحالي</li>
+        <li>اضغط على أي يوم لفتح (أو إنشاء) ملاحظته اليومية</li>
+        <li>من الإعدادات يمكنك تغيير بداية الأسبوع والتنسيقات</li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/10-calendar-sidebar.svg" alt="إضافة Calendar في الشريط الجانبي لـ Obsidian">
+        <figcaption>📅 إضافة Calendar في الشريط الأيمن — النقطة البنفسجية تحت التاريخ تعني وجود ملاحظة يومية. اضغط أي يوم لفتحه</figcaption>
+      </figure>
+
+      <h3>🗄️ د. كتابة أوّل Dataview Query</h3>
+      <p>أضف إلى أي ملاحظة درس YAML Frontmatter قبل النص:</p>
+
+      <figure class="screenshot">
+        <img src="images/12-yaml-frontmatter.svg" alt="YAML Frontmatter في محرر Obsidian بوضع Source mode">
+        <figcaption>📋 YAML Frontmatter — البيانات الوصفية بين --- و --- تجعل كل ملاحظة قابلة للبحث والفلترة بـ Dataview</figcaption>
+      </figure>
+<pre><code>---
+type: درس
+subject: أصول الفقه
+date: 2026-04-24
+teacher: الشيخ فلان
+status: مراجع
+---
+
+## ملخّص الدرس
+...</code></pre>
+
+      <p>افعل هذا في 5-10 ملاحظات دروس. ثم أنشئ ملاحظة جديدة باسم <code>📚 فهرس الدروس</code>:</p>
+
+<pre><code>```dataview
+TABLE subject AS "المادة", teacher AS "المدرّس", date AS "التاريخ", status AS "الحالة"
+FROM "02 - Notes"
+WHERE type = "درس"
+SORT date DESC
+```</code></pre>
+
+      <p>
+        احفظ الملاحظة، وستجد جدولًا حيًّا يعرض كل دروسك، ويُحدَّث تلقائيًا كلما أضفت ملاحظة جديدة فيها
+        <code>type: درس</code>.
+      </p>
+
+      <figure class="screenshot">
+        <img src="images/11-dataview-table.svg" alt="جدول Dataview مُصيَّر في Obsidian يعرض بيانات الكتب">
+        <figcaption>🗄️ Dataview يحوّل الكود إلى جدول حيّ — يتجدّد تلقائيًا عند إضافة أي ملاحظة جديدة</figcaption>
+      </figure>
+
+      <h3>✨ هـ. استعلام أبسط — قائمة</h3>
+<pre><code>```dataview
+LIST
+FROM #أصول
+SORT file.ctime DESC
+LIMIT 10
+```</code></pre>
+      <p>يعرض آخر 10 ملاحظات موسومة بـ <code>#أصول</code> مرتّبة بتاريخ الإنشاء.</p>
+
+      <h3>✅ و. تجربة Tasks</h3>
+      <p>في أي ملاحظة اكتب:</p>
+<pre><code>- [ ] قراءة الفصل الأول من فرائد الأصول 📅 2026-04-30
+- [ ] مراجعة درس أمس 📅 2026-04-25 ⏫
+- [ ] تلخيص باب الاستصحاب 📅 2026-05-10 🔁 every week</code></pre>
+      <p>
+        الآن في أي ملاحظة أخرى، يمكنك عرض كل المهام غير المنجزة من كل الـ Vault:
+      </p>
+<pre><code>```tasks
+not done
+sort by due
+```</code></pre>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:rgba(245,158,11,0.2);color:#fcd34d;">🎓</div>
+      <div>
+        <h2 class="section-title">ثالثًا · نصائح المحترفين</h2>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h3>✅ قواعد ذهبية في YAML</h3>
+      <ul>
+        <li><strong>حقول ثابتة</strong>: اختر 5-7 حقول أساسية تظهر في كل ملاحظة من النوع نفسه (type, status, date, tags)</li>
+        <li><strong>قيم موحّدة</strong>: استخدم دومًا <code>status: قيد القراءة</code> وليس مرة "قيد القراءة" ومرة "جاري قراءته"</li>
+        <li><strong>اكتب المصفوفات هكذا</strong>: <code>tags: [فقه, أصول]</code></li>
+        <li><strong>اجعل YAML جزءًا من القوالب</strong> — لن تضطر لكتابته يدويًا كل مرة</li>
+      </ul>
+
+      <h3>❌ أخطاء شائعة</h3>
+      <div class="feat-grid">
+        <div class="feat-item">
+          <h4>Dataview على مجلد ضخم</h4>
+          <p>استعلام على كل الـ Vault يبطئ البرنامج. حدّد <code>FROM "مجلد محدد"</code>.</p>
+        </div>
+        <div class="feat-item">
+          <h4>عدم توحيد الحقول</h4>
+          <p>إن كتبت "type" مرة و"نوع" مرة، سينكسر الاستعلام. اعتمد صيغة واحدة.</p>
+        </div>
+        <div class="feat-item">
+          <h4>كثرة الإضافات</h4>
+          <p>20 إضافة غير مستخدمة = بطء + تعقيد. احذف ما لا تستعمله.</p>
+        </div>
+        <div class="feat-item">
+          <h4>اعتماد Dataview لكل شيء</h4>
+          <p>للأشياء البسيطة، الوسوم والروابط تكفي. Dataview للأشياء التي تحتاج فلترة متعدّدة.</p>
+        </div>
+      </div>
+
+      <div class="info-box success">
+        <div class="info-box-title">🏆 مبدأ محترف</div>
+        صمّم <strong>قاموسًا داخليًا</strong> للحقول والقيم:
+        اكتب ملاحظة باسم <code>_conventions</code> فيها كل الحقول المسموحة وقيمها المقبولة
+        — سيضبط نظامك لسنوات.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="exercise">
+      <h3>واجب اليوم الثالث</h3>
+      <ol>
+        <li>ثبّت الإضافات الست المذكورة (Calendar, Dataview, Tasks, Templater, Natural Language Dates, Advanced Tables)</li>
+        <li>أضف YAML Frontmatter إلى <strong>10 ملاحظات دروس</strong> بالحقول:
+          <code>type, subject, teacher, date, status</code></li>
+        <li>أنشئ ملاحظة <code>📚 فهرس الدروس</code> وضع فيها جدول Dataview يعرض كل دروسك</li>
+        <li>أنشئ ملاحظة <code>✅ مهامي</code> فيها استعلام Tasks لعرض كل المهام غير المنجزة</li>
+        <li>أنشئ ملاحظة <code>_conventions</code> تسجّل فيها الحقول الموحّدة والقيم المقبولة</li>
+        <li>استخدم Calendar للتنقّل بين آخر 3 أيام والتأكد أن ملاحظاتها موجودة</li>
+      </ol>
+    </div>
+  </section>
+
+  <nav class="page-nav">
+    <a href="day2.html" class="prev">
+      <span class="nav-label">→ السابق</span>
+      <span class="nav-title">اليوم 2 · Daily Notes</span>
+    </a>
+    <a href="day4.html" class="next">
+      <span class="nav-label">التالي ←</span>
+      <span class="nav-title">اليوم 4 · Dataview المتقدم</span>
+    </a>
+  </nav>
+
+</main>
+
+<footer>
+  <p>📓 <strong>دورة Obsidian الاحترافية</strong> · اليوم الثالث · Community Plugins و Dataview</p>
+</footer>
+
+</body>
+</html>

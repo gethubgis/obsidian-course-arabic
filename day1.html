@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اليوم الأول · الأساسيات وبناء الـ Vault — دورة Obsidian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;900&family=Tajawal:wght@300;400;500;700;900&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero">
+  <span class="hero-badge">🗓️ اليوم الأول — ساعتان إلى ثلاث</span>
+  <h1>الأساسيات وبناء الـ Vault</h1>
+  <p class="hero-sub">
+    اليوم نبدأ من الصفر: تثبيت البرنامج، إنشاء أوّل Vault، وفهم المفاهيم السبعة الجوهرية
+    التي يقوم عليها كامل النظام — Note, Folder, Tag, Link, Backlink, Graph View.
+  </p>
+</header>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <div class="topnav-brand">دورة Obsidian</div>
+    <a href="index.html">الرئيسية</a>
+    <a href="day1.html" class="active">اليوم 1</a>
+    <a href="day2.html">اليوم 2</a>
+    <a href="day3.html">اليوم 3</a>
+    <a href="day4.html">اليوم 4</a>
+    <a href="day5.html">اليوم 5</a>
+    <a href="day6.html">اليوم 6</a>
+    <a href="day7.html">اليوم 7</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- 1. CONCEPTUAL EXPLANATION -->
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:rgba(124,58,237,0.2);color:#c4b5fd;">📘</div>
+      <div>
+        <h2 class="section-title">أولًا · الشرح المفاهيمي</h2>
+        <p class="section-subtitle">فهم عميق للمفاهيم قبل أي تطبيق</p>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h2>ما هو Obsidian؟</h2>
+      <p>
+        Obsidian برنامج لإدارة الملاحظات يعمل على ملفّات <strong>Markdown (.md)</strong> محلية على جهازك —
+        لا سحابة إجبارية، ولا قاعدة بيانات مغلقة. ملفّاتك ملكك أنت، تبقى نصًّا بسيطًا يمكنك فتحه في
+        أي محرّر نصوص بعد 30 سنة.
+      </p>
+      <p>
+        الفكرة الجوهرية في Obsidian ليست مجرد كتابة الملاحظات، بل <strong>ربطها ببعضها</strong>
+        كشبكة عنكبوتية من الأفكار والمسائل والفوائد — تمامًا كما يعمل دماغك.
+      </p>
+
+      <h3>🔹 المفهوم 1 · Vault (القبو المعرفي)</h3>
+      <p>
+        Vault ببساطة هو <strong>مجلد على جهازك</strong> يحتوي كلّ ملاحظاتك. كل Vault مستقل ومعزول عن غيره.
+        يمكن أن يكون لديك Vault للدراسة الحوزوية، وآخر للمشاريع الشخصية، وثالث للكتابات الأدبية.
+      </p>
+      <div class="info-box tip">
+        <div class="info-box-title">💡 نصيحة مبكرة</div>
+        ابدأ بـ <strong>Vault واحد شامل</strong> — تقسيم المعرفة لعدة Vaults مبكرًا يقتل قوة الربط بينها.
+        الشبكة المعرفية تصبح أقوى كلما كانت أكبر وأكثر ترابطًا.
+      </div>
+
+      <h3>🔹 المفهوم 2 · Note (الملاحظة)</h3>
+      <p>
+        الملاحظة ملفّ <code>.md</code> واحد. قد تكون صفحة كاملة عن مسألة فقهية، أو بطاقة صغيرة فيها فائدة واحدة،
+        أو تلخيص فصل من كتاب. القاعدة الذهبية: <strong>ملاحظة واحدة = فكرة واحدة قائمة بذاتها</strong>.
+      </p>
+
+      <h3>🔹 المفهوم 3 · Folder (المجلّد)</h3>
+      <p>
+        مجلدات تقليدية لتنظيم الملاحظات. لكن في Obsidian تُستخدم باعتدال —
+        لأنّ <strong>الربط (Links) أقوى من التصنيف (Folders)</strong> بكثير في نظام معرفي حيّ.
+      </p>
+
+      <h3>🔹 المفهوم 4 · Tag (الوسم)</h3>
+      <p>
+        نكتب في أي مكان داخل الملاحظة <code>#فقه</code> أو <code>#أصول/استصحاب</code> لنصنّفها عرضيًا،
+        بحيث يمكننا لاحقًا استدعاء كل الملاحظات التي تحمل هذا الوسم.
+        الوسوم <strong>تصنيف موضوعي</strong>، بينما المجلدات <strong>تصنيف مكاني</strong>.
+      </p>
+
+      <h3>🔹 المفهوم 5 · Link (الربط)</h3>
+      <p>
+        تكتب <code>[[اسم الملاحظة]]</code> داخل النص، فتتحوّل إلى <strong>رابط مباشر</strong> للملاحظة الأخرى.
+        هذا هو السحر الحقيقي — تبني شبكة من الأفكار المترابطة.
+      </p>
+      <pre><code>في بحثنا عن الاستصحاب، ترتبط المسألة بـ [[قاعدة اليقين لا يزول بالشك]]
+وأيضًا بـ [[حجية الظن]] التي ناقشها [[الشيخ الأنصاري]] في رسائله.</code></pre>
+
+      <h3>🔹 المفهوم 6 · Backlink (الرابط العكسي)</h3>
+      <p>
+        إذا أشرت من ملاحظة "أ" إلى ملاحظة "ب"، فإن ملاحظة "ب" ستعرف تلقائيًا أن ملاحظة "أ"
+        قد أشارت إليها. هذه الميزة — التي لا تملكها معظم برامج الملاحظات — تجعل كل ملاحظة
+        <strong>تكتشف علاقاتها بنفسها</strong>.
+      </p>
+
+      <h3>🔹 المفهوم 7 · Graph View (المنظور الشبكي)</h3>
+      <p>
+        عرض بصري يُظهر كل ملاحظاتك كنقاط، وكل الروابط بينها كخطوط. مع الوقت ستبدو خريطة
+        دماغك المعرفية — وستكتشف فيها علاقات لم تلاحظها أثناء الكتابة.
+      </p>
+    </div>
+  </section>
+
+  <!-- 2. PRACTICAL STEPS -->
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:rgba(6,182,212,0.2);color:#67e8f9;">⚙️</div>
+      <div>
+        <h2 class="section-title">ثانيًا · التطبيق العملي خطوة بخطوة</h2>
+        <p class="section-subtitle">نفّذ هذه الخطوات بنفسك — لا تكتفِ بالقراءة</p>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h3>📥 أ. تثبيت البرنامج</h3>
+      <ol class="steps-list">
+        <li>افتح متصفّحك واذهب إلى الموقع الرسمي: <code>obsidian.md</code></li>
+        <li>اضغط على زر <strong>Download</strong></li>
+        <li>اختر نسخة نظام تشغيلك (Windows / macOS / Linux)</li>
+        <li>حمّل الملف، شغّله، واتبع خطوات التثبيت العادية</li>
+        <li>افتح البرنامج بعد انتهاء التثبيت</li>
+      </ol>
+
+      <h3>🏗️ ب. إنشاء أوّل Vault</h3>
+      <ol class="steps-list">
+        <li>عند أول فتح للبرنامج ستظهر نافذة الترحيب</li>
+        <li>اضغط على <strong>Create new vault</strong></li>
+        <li>اكتب اسم الـ Vault — ننصح باسم: <code>Second Brain</code></li>
+        <li>اضغط <strong>Browse</strong> واختر مكان الحفظ (مثلًا مجلد <code>Documents</code>)</li>
+        <li>اضغط <strong>Create</strong></li>
+        <li>سيفتح البرنامج Vault فارغًا جاهزًا للعمل</li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/01-create-vault.svg" alt="شاشة إنشاء Vault جديد في Obsidian">
+        <figcaption>🖥️ واجهة Obsidian عند الإطلاق الأول — اضغط "Create new vault" ثم سمّه Second Brain</figcaption>
+      </figure>
+
+      <div class="info-box warn">
+        <div class="info-box-title">⚠️ مكان الحفظ مهم جدًا</div>
+        <strong>لا تضع الـ Vault داخل OneDrive أو Google Drive أو iCloud مباشرة</strong>.
+        سيأتي اليوم السابع للحديث عن التزامن الصحيح. حاليًا ضعه في مجلد محلي عادي.
+      </div>
+
+      <h3>🗂️ ج. بناء الهيكل الأساسي</h3>
+      <p>أنشئ المجلدات التالية داخل الـ Vault (بالضغط بالزر الأيمن في الشريط الجانبي → New folder):</p>
+      <pre><code>Second Brain/
+├─ 00 - Inbox/            ← كل فكرة جديدة تنزل هنا أولًا
+├─ 01 - Daily Notes/      ← الملاحظات اليومية (سنفعّلها غدًا)
+├─ 02 - Notes/            ← الملاحظات الدائمة
+├─ 03 - Projects/         ← المشاريع النشطة (كتاب، بحث، مشروع فكري)
+├─ 04 - Areas/            ← المجالات الدائمة (فقه، أصول، تفسير، حديث)
+├─ 05 - Resources/        ← المراجع (كتب، مقالات، روابط)
+├─ 06 - Archive/          ← ما انتهى منه
+├─ 99 - Templates/        ← القوالب الجاهزة
+└─ _Attachments/          ← الصور والمرفقات</code></pre>
+
+      <figure class="screenshot">
+        <img src="images/03-folder-tree.svg" alt="هيكل مجلدات Vault في شريط Obsidian الجانبي">
+        <figcaption>📁 شريط Obsidian الجانبي بعد إنشاء المجلدات التسعة — هذا هو هيكل Second Brain المثالي</figcaption>
+      </figure>
+
+      <h3>📝 د. إنشاء أوّل ملاحظة</h3>
+      <ol class="steps-list">
+        <li>اضغط على أيقونة الملاحظة الجديدة في الشريط الأيمن (أو Ctrl+N)</li>
+        <li>اكتب اسم الملاحظة: <code>قاعدة الاستصحاب</code></li>
+        <li>انقلها يدويًا إلى مجلد <code>02 - Notes</code></li>
+        <li>اكتب بداخلها شرحًا موجزًا</li>
+        <li>في السطر الأول، اكتب الوسم: <code>#أصول/استصحاب</code></li>
+        <li>احفظ (Ctrl+S — يحفظ تلقائيًا غالبًا)</li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/02-new-note.svg" alt="زر New note في شريط Obsidian الجانبي">
+        <figcaption>✏️ الضغط على أيقونة الملاحظة الجديدة (المحاطة بالإطار الأحمر) ينشئ ملاحظة فارغة فورًا</figcaption>
+      </figure>
+
+      <h3>🔗 هـ. إنشاء أوّل رابط بين ملاحظتين</h3>
+      <ol class="steps-list">
+        <li>أنشئ ملاحظة جديدة باسم: <code>اليقين لا يزول بالشك</code></li>
+        <li>ارجع إلى ملاحظة <code>قاعدة الاستصحاب</code></li>
+        <li>اكتب في المتن: <code>[[اليقين لا يزول بالشك]]</code></li>
+        <li>ستجد أن الكلمة تحوّلت إلى رابط ملوّن</li>
+        <li>اضغط عليه، ستنتقل إلى الملاحظة المرتبطة</li>
+        <li>في الملاحظة المرتبطة، افتح لوحة الـ <strong>Backlinks</strong> (الأيقونة السفلية اليمنى)</li>
+        <li>ستجد أن Obsidian يعرض لك تلقائيًا أن "قاعدة الاستصحاب" تشير إلى هذه الملاحظة</li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/04-backlinks-panel.svg" alt="لوحة Backlinks في Obsidian تعرض الملاحظات المرتبطة">
+        <figcaption>🔗 لوحة Backlinks في الشريط الأيمن — تظهر تلقائيًا كل ملاحظة أشارت إلى الملاحظة الحالية</figcaption>
+      </figure>
+
+      <h3>🕸️ و. استكشاف Graph View</h3>
+      <ol class="steps-list">
+        <li>اضغط على أيقونة Graph View في الشريط الأيمن (شكل دوائر متصلة)</li>
+        <li>ستظهر ملاحظاتك كنقاط والروابط كخطوط</li>
+        <li>قرّب بعجلة الفأرة لرؤية التفاصيل</li>
+        <li>اضغط على أي نقطة لترى الملاحظة المرتبطة بها</li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/05-graph-view.svg" alt="Graph View في Obsidian يعرض شبكة الملاحظات المترابطة">
+        <figcaption>🕸️ Graph View — كل نقطة ملاحظة، وكل خط رابط. النقاط الأكبر = ملاحظات ذات روابط أكثر</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 3. BEST PRACTICES -->
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:rgba(245,158,11,0.2);color:#fcd34d;">🎓</div>
+      <div>
+        <h2 class="section-title">ثالثًا · نصائح المحترفين</h2>
+        <p class="section-subtitle">أخطاء شائعة وقواعد ذهبية</p>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h3>❌ أخطاء المبتدئين الشائعة</h3>
+      <ul>
+        <li><strong>الإكثار من المجلدات المتداخلة</strong> — 4 مجلدات داخل بعضها تقتل التنظيم. اجعل العمق سطحين كحد أقصى.</li>
+        <li><strong>استخدام الوسوم كأنها مجلدات</strong> — <code>#فقه</code> لن يفيد إذا كان على 500 ملاحظة. استخدم تفرّع دقيق: <code>#فقه/طهارة</code>، <code>#فقه/صلاة</code>.</li>
+        <li><strong>ملاحظات طويلة جدًا</strong> — ملاحظة عن "الفقه كله" بلا معنى. قسّم إلى ملاحظات صغيرة مترابطة.</li>
+        <li><strong>تأجيل الربط</strong> — كل ملاحظة جديدة اسأل نفسك: بأي ملاحظة سابقة ترتبط؟</li>
+        <li><strong>الهوس بالتنظيم المبكر</strong> — لا تبني نظامًا معقدًا قبل أن تجمع محتوى. النظام يتشكّل من المحتوى.</li>
+      </ul>
+
+      <h3>✅ قواعد ذهبية</h3>
+      <div class="feat-grid">
+        <div class="feat-item">
+          <h4>متى أستخدم Tag؟</h4>
+          <p>حين أريد تصنيفًا <strong>متعدّدًا</strong> لموضوع عابر: #مراجعة، #يحتاج-تحقق.</p>
+        </div>
+        <div class="feat-item">
+          <h4>متى أستخدم Link؟</h4>
+          <p>حين توجد <strong>علاقة معنوية</strong> بين ملاحظتين — وهذا الافتراضي دائمًا.</p>
+        </div>
+        <div class="feat-item">
+          <h4>متى أستخدم Folder؟</h4>
+          <p>فقط للفصل بين <strong>أنواع</strong> الملاحظات (مشروع، مرجع، يومية) — لا للمواضيع.</p>
+        </div>
+        <div class="feat-item">
+          <h4>قاعدة Inbox الذهبية</h4>
+          <p>كل ملاحظة جديدة تنزل في Inbox، ثم تُعالج وتُنقل لاحقًا — لا تصنّف وأنت تكتب.</p>
+        </div>
+      </div>
+
+      <div class="info-box success">
+        <div class="info-box-title">🏆 مبدأ Atomic Notes</div>
+        اعتمد منذ اليوم الأول مبدأ <strong>الملاحظة الذرية</strong>: فكرة واحدة مكتملة في كل ملاحظة،
+        بعنوان واضح يصف الفكرة — لا الموضوع العام. مثلًا:
+        <br>❌ <code>الاستصحاب</code>
+        <br>✅ <code>لا يصحّ الاستصحاب مع الشكّ في الموضوع</code>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. EXERCISE -->
+  <section class="section">
+    <div class="exercise">
+      <h3>واجب اليوم الأول</h3>
+      <p>نفّذ هذه المهمة بالكامل قبل الانتقال إلى اليوم الثاني:</p>
+      <ol>
+        <li>ثبّت Obsidian وأنشئ Vault باسم <code>Second Brain</code></li>
+        <li>أنشئ هيكل المجلدات الكامل (9 مجلدات المذكورة أعلاه)</li>
+        <li>أنشئ <strong>5 ملاحظات</strong> مترابطة حول موضوع فقهي أو أصولي تهتم به:
+          <ul style="margin:10px 0;">
+            <li>الملاحظة الأساسية (مثلًا: <code>قاعدة الاستصحاب</code>)</li>
+            <li>4 ملاحظات فرعية مرتبطة بها عبر <code>[[...]]</code></li>
+          </ul>
+        </li>
+        <li>أضف إلى كل ملاحظة وسمًا مناسبًا (مثلًا <code>#أصول/استصحاب</code>)</li>
+        <li>افتح Graph View وتأمّل في شبكة الملاحظات الخمس</li>
+        <li>التقط لقطة شاشة لخرائطك الشبكية — ستقارنها بعد 7 أيام وترى الفرق المذهل</li>
+      </ol>
+    </div>
+
+    <div class="info-box purple">
+      <div class="info-box-title">🚀 ما ستنجزه اليوم</div>
+      ستنهي اليوم وأنت تمتلك Vault منظّمًا، تفهم Note/Folder/Tag/Link/Backlink/Graph،
+      وقد بنيت أوّل شبكة معرفية ذرية لك. هذا أساس كل ما سيأتي لاحقًا.
+    </div>
+  </section>
+
+  <!-- PAGE NAV -->
+  <nav class="page-nav">
+    <a href="index.html" class="prev">
+      <span class="nav-label">→ عودة إلى</span>
+      <span class="nav-title">الرئيسية</span>
+    </a>
+    <a href="day2.html" class="next">
+      <span class="nav-label">التالي ←</span>
+      <span class="nav-title">اليوم 2 · Daily Notes و Templates</span>
+    </a>
+  </nav>
+
+</main>
+
+<footer>
+  <p>📓 <strong>دورة Obsidian الاحترافية</strong> · اليوم الأول · الأساسيات وبناء الـ Vault</p>
+</footer>
+
+</body>
+</html>

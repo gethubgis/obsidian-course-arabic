@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="system-ui,-apple-system,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#7c6fd3"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="560" fill="#f9f9f9" rx="10"/>
+  <rect width="900" height="36" fill="#e8e8ea" rx="10"/>
+  <rect y="18" width="900" height="18" fill="#e8e8ea"/>
+  <circle cx="20" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="18" r="6" fill="#27c93f"/>
+  <text x="450" y="24" text-anchor="middle" fill="#666" font-size="12">درس أصول الفقه — Insert template</text>
+
+  <!-- Left strip -->
+  <rect x="0" y="36" width="44" height="524" fill="#e2e2e5"/>
+
+  <!-- Before: Empty note -->
+  <rect x="44" y="36" width="390" height="524" fill="#ffffff"/>
+  <rect x="44" y="36" width="390" height="40" fill="#f5f5f7" stroke="#e0e0e0"/>
+  <text x="239" y="62" text-anchor="middle" fill="#888" font-size="12">درس أصول الفقه 2026-04-24</text>
+
+  <text x="70" y="110" fill="#1f2328" font-size="16" font-weight="700">درس أصول الفقه 2026-04-24</text>
+  <line x1="55" y1="123" x2="420" y2="123" stroke="#eee"/>
+  <text x="80" y="160" fill="#aaa" font-size="13" font-style="italic">اضغط Ctrl+P واختر "Insert template"</text>
+  <text x="80" y="180" fill="#aaa" font-size="13" font-style="italic">ثم اختر "قالب الدرس الحوزوي"</text>
+
+  <!-- Command palette popup -->
+  <rect x="80" y="200" width="310" height="160" fill="#1f2a3a" stroke="#3b4a6b" rx="8" filter="drop-shadow(0 8px 20px rgba(0,0,0,0.4))"/>
+  <rect x="92" y="212" width="286" height="34" fill="#141c2a" stroke="#4a5568" rx="6"/>
+  <text x="112" y="234" fill="#9ca3af" font-size="12" font-style="italic">Insert template...</text>
+
+  <rect x="92" y="252" width="286" height="26" fill="rgba(124,111,211,0.3)" rx="4"/>
+  <text x="108" y="269" fill="#e2e8f0" font-size="12" font-weight="700">📋 قالب الدرس الحوزوي</text>
+  <rect x="344" y="254" width="28" height="20" fill="#374151" rx="4"/>
+  <text x="358" y="268" text-anchor="middle" fill="#9ca3af" font-size="10">↵</text>
+
+  <rect x="92" y="284" width="286" height="26" fill="transparent" rx="4"/>
+  <text x="108" y="300" fill="#9ca3af" font-size="12">📋 قالب يومي</text>
+  <rect x="92" y="316" width="286" height="26" fill="transparent" rx="4"/>
+  <text x="108" y="332" fill="#9ca3af" font-size="12">📋 قالب فائدة</text>
+
+  <!-- Arrow: before → after -->
+  <line x1="436" y1="280" x2="484" y2="280" stroke="#7c6fd3" stroke-width="3" marker-end="url(#arrd)"/>
+  <text x="460" y="272" text-anchor="middle" fill="#7c6fd3" font-size="11" font-weight="700">Enter</text>
+
+  <!-- After: Note with template filled -->
+  <rect x="490" y="36" width="410" height="524" fill="#ffffff"/>
+  <rect x="490" y="36" width="410" height="40" fill="#f5f5f7" stroke="#e0e0e0"/>
+  <text x="695" y="62" text-anchor="middle" fill="#888" font-size="12">درس أصول الفقه 2026-04-24</text>
+
+  <text x="516" y="95" fill="#1f2328" font-size="14" font-weight="700">درس أصول الفقه 2026-04-24</text>
+  <line x1="500" y1="105" x2="880" y2="105" stroke="#eee"/>
+
+  <!-- Template content filled -->
+  <text x="520" y="130" fill="#7c6fd3" font-size="12" font-weight="700">## 📚 بيانات الدرس</text>
+  <text x="520" y="150" fill="#888" font-size="12">- <tspan font-weight="700" fill="#555">المادة:</tspan> أصول الفقه</text>
+  <text x="520" y="168" fill="#888" font-size="12">- <tspan font-weight="700" fill="#555">المدرّس:</tspan> الشيخ فلان الديني</text>
+  <text x="520" y="186" fill="#888" font-size="12">- <tspan font-weight="700" fill="#555">الكتاب:</tspan> فرائد الأصول</text>
+  <text x="520" y="204" fill="#888" font-size="12">- <tspan font-weight="700" fill="#555">الصفحة:</tspan> 680</text>
+
+  <text x="520" y="232" fill="#7c6fd3" font-size="12" font-weight="700">## 📝 ملخّص الدرس</text>
+  <text x="520" y="252" fill="#555" font-size="12">تناول الدرس اليوم باب الاستصحاب في...</text>
+
+  <text x="520" y="282" fill="#7c6fd3" font-size="12" font-weight="700">## 💡 الفوائد المستفادة</text>
+  <text x="520" y="302" fill="#bbb" font-size="12" font-style="italic">|</text>
+
+  <text x="520" y="332" fill="#7c6fd3" font-size="12" font-weight="700">## ❓ الإشكالات</text>
+  <text x="520" y="362" fill="#7c6fd3" font-size="12" font-weight="700">## 🔗 المرتبطات</text>
+  <text x="520" y="380" fill="#e8e7f2" font-size="12">- [[فرائد الأصول]] - [[قاعدة الاستصحاب]]</text>
+
+  <rect x="500" y="395" width="380" height="50" fill="#f0f4ff" stroke="#c7d2fe" rx="6"/>
+  <text x="690" y="418" text-anchor="middle" fill="#4338ca" font-size="12" font-weight="800">✅ القالب ظهر تلقائيًا في ثانية!</text>
+  <text x="690" y="436" text-anchor="middle" fill="#6b7280" font-size="11">لم تكتب بنية الملاحظة — جاءت من القالب</text>
+
+  <!-- Side label -->
+  <text x="240" y="46" text-anchor="middle" fill="#888" font-size="11">قبل إدراج القالب</text>
+  <text x="695" y="46" text-anchor="middle" fill="#166534" font-size="11">بعد إدراج القالب ✓</text>
+</svg>

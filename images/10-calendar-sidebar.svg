@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="system-ui,-apple-system,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="560" fill="#f9f9f9" rx="10"/>
+  <rect width="900" height="36" fill="#e8e8ea" rx="10"/>
+  <rect y="18" width="900" height="18" fill="#e8e8ea"/>
+  <circle cx="20" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="18" r="6" fill="#27c93f"/>
+
+  <!-- Left icon strip -->
+  <rect x="0" y="36" width="44" height="524" fill="#e2e2e5"/>
+  <text x="22" y="72" text-anchor="middle" fill="#555" font-size="18">📁</text>
+  <text x="22" y="108" text-anchor="middle" fill="#555" font-size="18">🔍</text>
+  <text x="22" y="144" text-anchor="middle" fill="#555" font-size="18">📅</text>
+
+  <!-- File explorer -->
+  <rect x="44" y="36" width="200" height="524" fill="#f5f5f7" stroke="#e0e0e0"/>
+  <text x="144" y="60" text-anchor="middle" fill="#333" font-size="13" font-weight="700">Files</text>
+  <text x="60" y="90" fill="#888" font-size="11">📓 Second Brain</text>
+  <rect x="44" y="98" width="200" height="22" fill="rgba(124,111,211,0.1)"/>
+  <text x="58" y="113" fill="#7c6fd3" font-size="11" font-weight="700">📅 2026-04-24</text>
+  <text x="58" y="134" fill="#888" font-size="11">📅 2026-04-23</text>
+  <text x="58" y="154" fill="#888" font-size="11">📅 2026-04-22</text>
+  <text x="58" y="174" fill="#888" font-size="11">📝 قاعدة الاستصحاب</text>
+
+  <!-- Main editor -->
+  <rect x="244" y="36" width="396" height="524" fill="#ffffff"/>
+  <text x="442" y="70" text-anchor="middle" fill="#888" font-size="12">2026-04-24</text>
+  <text x="270" y="110" fill="#1f2328" font-size="20" font-weight="700">2026-04-24 — Saturday</text>
+  <line x1="260" y1="125" x2="620" y2="125" stroke="#eee"/>
+  <text x="270" y="155" fill="#555" font-size="13">## 🎯 أهداف اليوم</text>
+  <text x="270" y="175" fill="#888" font-size="12">- [x] قراءة درس الأصول</text>
+  <text x="270" y="193" fill="#888" font-size="12">- [ ] مراجعة أمس</text>
+  <text x="270" y="215" fill="#555" font-size="13">## 📖 ما درست</text>
+  <text x="270" y="235" fill="#888" font-size="12">حضرت درس الاستصحاب مع الأستاذ...</text>
+
+  <!-- Right sidebar: Calendar plugin -->
+  <rect x="640" y="36" width="260" height="524" fill="#f7f7fa" stroke="#e0e0e0"/>
+  <rect x="640" y="36" width="260" height="36" fill="#eeeef2"/>
+  <text x="770" y="59" text-anchor="middle" fill="#333" font-size="13" font-weight="700">Calendar</text>
+
+  <!-- Calendar widget -->
+  <rect x="654" y="82" width="232" height="220" fill="#ffffff" stroke="#e0e0e0" rx="8"/>
+
+  <!-- Month header -->
+  <text x="770" y="104" text-anchor="middle" fill="#333" font-size="14" font-weight="700">April 2026</text>
+  <text x="660" y="104" fill="#7c6fd3" font-size="16">‹</text>
+  <text x="872" y="104" fill="#7c6fd3" font-size="16">›</text>
+
+  <!-- Day headers -->
+  <g fill="#888" font-size="11" text-anchor="middle">
+    <text x="670" y="122">Su</text><text x="700" y="122">Mo</text><text x="730" y="122">Tu</text>
+    <text x="760" y="122">We</text><text x="790" y="122">Th</text><text x="820" y="122">Fr</text><text x="850" y="122">Sa</text>
+  </g>
+  <line x1="656" y1="126" x2="878" y2="126" stroke="#f0f0f0"/>
+
+  <!-- Week rows -->
+  <g fill="#444" font-size="12" text-anchor="middle">
+    <text x="820" y="144">3</text><text x="850" y="144">4</text>
+    <text x="670" y="162">5</text><text x="700" y="162">6</text><text x="730" y="162">7</text>
+    <text x="760" y="162">8</text><text x="790" y="162">9</text><text x="820" y="162">10</text><text x="850" y="162">11</text>
+    <text x="670" y="180">12</text><text x="700" y="180">13</text><text x="730" y="180">14</text>
+    <text x="760" y="180">15</text><text x="790" y="180">16</text><text x="820" y="180">17</text><text x="850" y="180">18</text>
+    <text x="670" y="198">19</text><text x="700" y="198">20</text><text x="730" y="198">21</text>
+    <text x="760" y="198">22</text>
+  </g>
+
+  <!-- Days with notes (dots below) -->
+  <circle cx="790" cy="202" r="3" fill="#7c6fd3"/>
+  <circle cx="820" cy="202" r="3" fill="#7c6fd3"/>
+  <circle cx="850" cy="202" r="3" fill="#7c6fd3"/>
+
+  <!-- Today highlighted -->
+  <g text-anchor="middle">
+    <text x="670" y="216" fill="#444" font-size="12">23</text>
+    <circle cx="700" cy="211" r="14" fill="#7c6fd3"/>
+    <text x="700" y="216" fill="#ffffff" font-size="12" font-weight="700">24</text>
+    <circle cx="700" cy="218" r="3" fill="#fbbf24"/>
+    <text x="730" y="216" fill="#444" font-size="12">25</text>
+    <text x="760" y="216" fill="#444" font-size="12">26</text>
+  </g>
+
+  <!-- Explanation under calendar -->
+  <rect x="654" y="316" width="232" height="80" fill="#f0f0f8" stroke="#d0d0e8" rx="7"/>
+  <text x="770" y="338" text-anchor="middle" fill="#7c6fd3" font-size="12" font-weight="700">كيف تستخدم التقويم؟</text>
+  <text x="770" y="356" text-anchor="middle" fill="#555" font-size="11">• النقطة = يومية موجودة</text>
+  <text x="770" y="372" text-anchor="middle" fill="#555" font-size="11">• اضغط يومًا لفتح يوميته</text>
+  <text x="770" y="388" text-anchor="middle" fill="#555" font-size="11">• دائرة بنفسجية = اليوم الحالي</text>
+
+  <!-- Annotation arrow -->
+  <line x1="700" y1="211" x2="640" y2="180" stroke="#dc2626" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="480" y="180" fill="#dc2626" font-size="12" font-weight="800">اضغط على أي يوم</text>
+  <text x="480" y="196" fill="#dc2626" font-size="12">لفتح ملاحظته اليومية</text>
+</svg>

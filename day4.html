@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اليوم الرابع · Dataview المتقدم والجداول الذكية — دورة Obsidian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;900&family=Tajawal:wght@300;400;500;700;900&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero">
+  <span class="hero-badge">🗓️ اليوم الرابع — ساعتان ونصف</span>
+  <h1>Dataview المتقدم<br>والجداول الذكية</h1>
+  <p class="hero-sub">
+    اليوم نحوّل Obsidian إلى قاعدة بيانات حيّة: فهارس بحثية ذكية، جداول كتبك،
+    لوحات مرجعية تتحدّث تلقائيًا، واستعلامات تكشف الأنماط الخفية في معرفتك.
+  </p>
+</header>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <div class="topnav-brand">دورة Obsidian</div>
+    <a href="index.html">الرئيسية</a>
+    <a href="day1.html">اليوم 1</a>
+    <a href="day2.html">اليوم 2</a>
+    <a href="day3.html">اليوم 3</a>
+    <a href="day4.html" class="active">اليوم 4</a>
+    <a href="day5.html">اليوم 5</a>
+    <a href="day6.html">اليوم 6</a>
+    <a href="day7.html">اليوم 7</a>
+  </div>
+</nav>
+
+<main>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:rgba(16,185,129,0.2);color:#6ee7b7;">📘</div>
+      <div>
+        <h2 class="section-title">أولًا · الشرح المفاهيمي</h2>
+        <p class="section-subtitle">العمق في Dataview — ما وراء الاستعلامات البسيطة</p>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h2>🔹 أنواع الاستعلامات الأربعة</h2>
+      <p>Dataview يقدّم 4 أنواع أساسية من الاستعلامات:</p>
+      <div class="feat-grid">
+        <div class="feat-item">
+          <h4>TABLE</h4>
+          <p>جدول بأعمدة مخصّصة — الأقوى للفهارس والمراجعات.</p>
+        </div>
+        <div class="feat-item">
+          <h4>LIST</h4>
+          <p>قائمة نقطية — مناسبة للتعدادات السريعة.</p>
+        </div>
+        <div class="feat-item">
+          <h4>TASK</h4>
+          <p>عرض كل المهام من كل الملاحظات مفلترةً.</p>
+        </div>
+        <div class="feat-item">
+          <h4>CALENDAR</h4>
+          <p>عرض تقويمي للملاحظات بناءً على تاريخ معيّن.</p>
+        </div>
+      </div>
+
+      <h2>🔹 Inline Fields (الحقول السطرية)</h2>
+      <p>
+        بدل كتابة حقل في YAML، يمكنك كتابته في <strong>أي مكان</strong> داخل النص بصيغة
+        <code>field:: value</code>. هذه طريقة أخفّ وأسرع للمعلومات التي تريد استدعاءها لاحقًا.
+      </p>
+<pre><code>الكتاب: فرائد الأصول
+التقييم:: 5
+القارئ:: الشيخ الأنصاري
+صفحات:: 1240</code></pre>
+
+      <h2>🔹 الحقول الضمنية (Implicit Fields)</h2>
+      <p>Dataview يضيف تلقائيًا لكل ملاحظة حقولًا دون أن تكتبها:</p>
+      <ul>
+        <li><code>file.name</code> — اسم الملف</li>
+        <li><code>file.link</code> — رابط الملف</li>
+        <li><code>file.ctime</code> — تاريخ الإنشاء</li>
+        <li><code>file.mtime</code> — تاريخ آخر تعديل</li>
+        <li><code>file.size</code> — الحجم</li>
+        <li><code>file.tags</code> — الوسوم</li>
+        <li><code>file.folder</code> — المجلد</li>
+        <li><code>file.inlinks</code> / <code>file.outlinks</code> — الروابط الداخلة والخارجة</li>
+      </ul>
+
+      <h2>🔹 DQL مقابل DataviewJS</h2>
+      <p>
+        <strong>DQL</strong> لغة استعلام بسيطة شبيهة بـ SQL.
+        <strong>DataviewJS</strong> تعطيك JavaScript كاملة داخل الملاحظة — قوّة بلا حدود
+        لكنها تحتاج معرفة بالبرمجة. في هذه الدورة نركز على DQL الكافية لمعظم الحالات.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:rgba(6,182,212,0.2);color:#67e8f9;">⚙️</div>
+      <div>
+        <h2 class="section-title">ثانيًا · التطبيق العملي خطوة بخطوة</h2>
+        <p class="section-subtitle">نبني أربع لوحات مرجعية حقيقية</p>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h3>📚 أ. بناء فهرس الكتب الحيّ</h3>
+      <ol class="steps-list">
+        <li>في مجلد <code>05 - Resources</code> أنشئ 5-10 ملاحظات بأسماء كتب قرأتها</li>
+        <li>في كل ملاحظة ضع YAML:</li>
+      </ol>
+<pre><code>---
+type: كتاب
+title: "فرائد الأصول"
+author: "الشيخ مرتضى الأنصاري"
+category: "أصول"
+status: "تم"
+rating: 5
+started: 2025-11-10
+finished: 2026-02-15
+pages: 1240
+---</code></pre>
+      <p>ثم أنشئ ملاحظة <code>📚 مكتبتي</code> فيها:</p>
+<pre><code>```dataview
+TABLE
+  author AS "المؤلّف",
+  category AS "الفئة",
+  rating AS "التقييم",
+  status AS "الحالة",
+  pages AS "الصفحات"
+FROM "05 - Resources"
+WHERE type = "كتاب"
+SORT rating DESC, finished DESC
+```</code></pre>
+
+      <h3>🔍 ب. فهرس الكتب قيد القراءة فقط</h3>
+<pre><code>```dataview
+TABLE
+  author AS "المؤلّف",
+  started AS "بداية القراءة",
+  pages AS "الصفحات"
+FROM "05 - Resources"
+WHERE type = "كتاب" AND status = "قيد القراءة"
+SORT started ASC
+```</code></pre>
+
+      <h3>📊 ج. إحصائيات سريعة</h3>
+<pre><code>```dataview
+TABLE length(rows) AS "عدد الكتب"
+FROM "05 - Resources"
+WHERE type = "كتاب"
+GROUP BY category
+```</code></pre>
+      <p>هذا الاستعلام يجمع الكتب حسب الفئة ويعرض عدد كل فئة.</p>
+
+      <figure class="screenshot">
+        <img src="images/11-dataview-table.svg" alt="جدول مكتبة Dataview يعرض الكتب مصنّفة بالتقييم والحالة">
+        <figcaption>📚 جدول Dataview لفهرس مكتبتك — مرتّب بالتقييم، مُلوَّن بالحالة، يتحدّث وحده</figcaption>
+      </figure>
+
+      <h3>📝 د. فهرس الفوائد المستخرَجة من الكتب</h3>
+      <p>أنشئ قالب "فائدة" بهذه الصيغة:</p>
+<pre><code>---
+type: فائدة
+source: "[[فرائد الأصول]]"
+page: 142
+category: أصول
+tags: [فائدة, حجية-الظن]
+---
+
+## النص
+
+
+## شرح موجز
+
+
+## تطبيق / استنتاج</code></pre>
+      <p>ثم في ملاحظة <code>💎 فوائدي</code>:</p>
+<pre><code>```dataview
+TABLE
+  source AS "المصدر",
+  page AS "الصفحة",
+  category AS "الفئة"
+FROM #فائدة
+SORT file.ctime DESC
+```</code></pre>
+
+      <h3>📅 هـ. فهرس الدروس حسب المادة</h3>
+<pre><code>```dataview
+TABLE WITHOUT ID
+  file.link AS "الدرس",
+  date AS "التاريخ",
+  teacher AS "المدرّس"
+FROM "02 - Notes"
+WHERE type = "درس"
+GROUP BY subject
+SORT date DESC
+```</code></pre>
+
+      <h3>🔗 و. ملاحظات معزولة (بلا روابط)</h3>
+      <p>هذا استعلام قوّته كبيرة — يكشف الملاحظات التي تحتاج ربطها بالنظام:</p>
+<pre><code>```dataview
+LIST
+FROM "02 - Notes"
+WHERE length(file.outlinks) = 0 AND length(file.inlinks) = 0
+SORT file.ctime DESC
+```</code></pre>
+
+      <figure class="screenshot">
+        <img src="images/12-yaml-frontmatter.svg" alt="YAML Frontmatter لملاحظة كتاب في Obsidian">
+        <figcaption>📋 YAML للكتب — حقول type/author/category/status/rating تصبح أعمدة في جدول Dataview</figcaption>
+      </figure>
+
+      <h3>✏️ ز. Inline Fields داخل النص</h3>
+      <p>داخل أي ملاحظة درس اكتب في المتن:</p>
+<pre><code>المسألة التي نوقشت: **الاستصحاب في الشبهات الحكمية**
+مدة الدرس:: 90 دقيقة
+مستوى الصعوبة:: عالٍ
+يحتاج مراجعة:: نعم</code></pre>
+      <p>هذه الحقول ستظهر كخصائص قابلة للاستعلام تمامًا كما في YAML.</p>
+
+      <div class="info-box tip">
+        <div class="info-box-title">💡 قاعدة ذهبية</div>
+        استخدم YAML لـ <strong>الحقول الأساسية الثابتة</strong>،
+        واستخدم Inline Fields للبيانات التي تنشأ داخل سياق النص.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:rgba(245,158,11,0.2);color:#fcd34d;">🎓</div>
+      <div>
+        <h2 class="section-title">ثالثًا · نصائح المحترفين</h2>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h3>✅ تصميم حقول فعّالة</h3>
+      <ul>
+        <li><strong>حقل <code>status</code> محدود القيم</strong>: اختر من: <code>مسودة / قيد العمل / مراجع / نهائي</code> — لا تخترع قيمًا جديدة كل مرة.</li>
+        <li><strong>حقول نعم/لا بدل حقول نصية</strong> — أسرع في الفلترة: <code>needs_review: true</code>.</li>
+        <li><strong>وحّد صيغة التاريخ</strong>: دومًا <code>YYYY-MM-DD</code> وإلا فـ Dataview لن يفرزه صحيحًا.</li>
+        <li><strong>استخدم category واحدة لكل ملاحظة</strong> بدل تعدد الحقول — والتفصيل بالوسوم.</li>
+      </ul>
+
+      <h3>✅ أداء Dataview</h3>
+      <ul>
+        <li>حدّد <code>FROM "مجلد"</code> بدل البحث في كل الـ Vault</li>
+        <li>استخدم <code>LIMIT 50</code> في الاستعلامات الاستكشافية</li>
+        <li>تجنّب كتابة استعلامات متعدّدة ثقيلة في نفس الملاحظة</li>
+      </ul>
+
+      <h3>❌ أخطاء شائعة</h3>
+      <div class="feat-grid">
+        <div class="feat-item">
+          <h4>YAML مكسور</h4>
+          <p>فراغ ناقص أو اقتباس مفقود = الملاحظة لا تظهر في النتائج. استخدم الـ Source mode للتحقق.</p>
+        </div>
+        <div class="feat-item">
+          <h4>قيم غير موحّدة</h4>
+          <p>"نعم" في ملاحظة و"true" في أخرى = فلترة خاطئة.</p>
+        </div>
+        <div class="feat-item">
+          <h4>حقول بالعربية والإنجليزية</h4>
+          <p>اختر لغة واحدة للحقول (يفضّل الإنجليزية) وألصق القيم عربية.</p>
+        </div>
+        <div class="feat-item">
+          <h4>تجاهل Inline Fields</h4>
+          <p>لا تضغط على YAML ضخم — Inline Fields أخفّ وأسرع للبيانات الجانبية.</p>
+        </div>
+      </div>
+
+      <div class="info-box purple">
+        <div class="info-box-title">🏆 مبدأ المحترفين</div>
+        <strong>ابدأ بالاستعلام، ثم صمّم الحقل</strong>. اسأل نفسك: ما الذي أريد البحث عنه لاحقًا؟
+        هذا يحدّد الحقول التي تحتاجها. لا تجمع حقولًا افتراضيًا قد لا تستخدمها.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="exercise">
+      <h3>واجب اليوم الرابع</h3>
+      <ol>
+        <li>أضف YAML كامل إلى <strong>10 كتب</strong> في مجلد <code>05 - Resources</code></li>
+        <li>صمّم لوحة <code>📚 مكتبتي</code> تعرض كل الكتب مصنّفة بالتقييم</li>
+        <li>صمّم لوحة <code>📖 قيد القراءة</code> تعرض الكتب التي <code>status = "قيد القراءة"</code></li>
+        <li>أنشئ <strong>15 ملاحظة "فائدة"</strong> مستخرجة من كتب فعلية مع المصدر والصفحة</li>
+        <li>أنشئ لوحة <code>💎 فوائدي</code> تعرض كل الفوائد مع مصدرها</li>
+        <li>أنشئ لوحة <code>🔍 ملاحظات معزولة</code> تكشف الملاحظات التي لا روابط لها</li>
+        <li>اقض 15 دقيقة في ربط أكبر عدد ممكن من الملاحظات المعزولة</li>
+      </ol>
+    </div>
+  </section>
+
+  <nav class="page-nav">
+    <a href="day3.html" class="prev">
+      <span class="nav-label">→ السابق</span>
+      <span class="nav-title">اليوم 3 · Community Plugins</span>
+    </a>
+    <a href="day5.html" class="next">
+      <span class="nav-label">التالي ←</span>
+      <span class="nav-title">اليوم 5 · Kanban والمشاريع</span>
+    </a>
+  </nav>
+
+</main>
+
+<footer>
+  <p>📓 <strong>دورة Obsidian الاحترافية</strong> · اليوم الرابع · Dataview المتقدم</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="system-ui,-apple-system,sans-serif">
+  <rect width="900" height="560" fill="#f9f9f9" rx="10"/>
+  <rect width="900" height="36" fill="#e8e8ea" rx="10"/>
+  <rect y="18" width="900" height="18" fill="#e8e8ea"/>
+  <circle cx="20" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="18" r="6" fill="#27c93f"/>
+  <text x="450" y="24" text-anchor="middle" fill="#666" font-size="12">🏠 Home — Second Brain</text>
+
+  <!-- Left strip -->
+  <rect x="0" y="36" width="44" height="524" fill="#e2e2e5"/>
+  <text x="22" y="72" text-anchor="middle" fill="#555" font-size="18">📁</text>
+
+  <!-- Sidebar narrow -->
+  <rect x="44" y="36" width="160" height="524" fill="#f5f5f7" stroke="#e0e0e0"/>
+  <text x="58" y="76" fill="#888" font-size="11">📓 Second Brain</text>
+  <rect x="44" y="84" width="160" height="22" fill="rgba(124,111,211,0.12)"/>
+  <text x="58" y="99" fill="#7c6fd3" font-size="11" font-weight="700">🏠 Home</text>
+  <text x="58" y="120" fill="#888" font-size="11">📅 2026-04-24</text>
+  <text x="58" y="140" fill="#888" font-size="11">✅ مركز المهام</text>
+  <text x="58" y="160" fill="#888" font-size="11">📚 مكتبتي</text>
+  <text x="58" y="180" fill="#888" font-size="11">⚖️ علم الأصول</text>
+
+  <!-- Main content area -->
+  <rect x="204" y="36" width="696" height="524" fill="#ffffff"/>
+
+  <!-- Page title -->
+  <text x="240" y="88" fill="#1f2328" font-size="22" font-weight="900">🏠 Second Brain — لوحة القيادة</text>
+  <line x1="220" y1="100" x2="880" y2="100" stroke="#eee"/>
+
+  <!-- Row 1: Today section + Tasks -->
+  <rect x="220" y="112" width="320" height="130" fill="#f8f9ff" stroke="#e0e0f0" rx="8"/>
+  <text x="236" y="134" fill="#7c6fd3" font-size="13" font-weight="800">🎯 اليوم — 2026-04-24</text>
+  <!-- Mini tasks -->
+  <text x="240" y="154" fill="#e02020" font-size="12">• [□] قراءة درس الأصول  📅 اليوم ⏫</text>
+  <text x="240" y="172" fill="#555" font-size="12">• [□] تلخيص الفصل الثالث  📅 اليوم</text>
+  <text x="240" y="190" fill="#555" font-size="12">• [□] مراجعة أسبوعية  📅 اليوم 🔁</text>
+  <text x="240" y="212" fill="#888" font-size="11" font-style="italic">↑ تحدّث تلقائيًا من Tasks plugin</text>
+  <text x="240" y="230" fill="#888" font-size="11" font-style="italic">ملاحظة اليوم: [[2026-04-24]]</text>
+
+  <!-- Active Projects -->
+  <rect x="555" y="112" width="325" height="130" fill="#fff7ed" stroke="#fed7aa" rx="8"/>
+  <text x="571" y="134" fill="#ea580c" font-size="13" font-weight="800">🔥 المشاريع النشطة</text>
+  <!-- Mini table -->
+  <text x="571" y="155" fill="#444" font-size="11" font-weight="700">المشروع                  الموعد</text>
+  <line x1="567" y1="160" x2="872" y2="160" stroke="#fed7aa"/>
+  <text x="571" y="176" fill="#7c6fd3" font-size="11">🔬 بحث: حجية الظن</text>
+  <text x="760" y="176" fill="#888" font-size="11">2026-08-30</text>
+  <text x="571" y="193" fill="#7c6fd3" font-size="11">📖 تلخيص فرائد الأصول</text>
+  <text x="760" y="193" fill="#888" font-size="11">2026-06-15</text>
+  <text x="571" y="210" fill="#7c6fd3" font-size="11">✍️ مقالة: الاستصحاب</text>
+  <text x="760" y="210" fill="#888" font-size="11">2026-05-20</text>
+  <text x="571" y="230" fill="#888" font-size="11" font-style="italic">↑ Dataview: تحدّث تلقائيًا</text>
+
+  <!-- Row 2: Currently reading + MOCs -->
+  <rect x="220" y="256" width="320" height="110" fill="#f0fdf4" stroke="#bbf7d0" rx="8"/>
+  <text x="236" y="278" fill="#166534" font-size="13" font-weight="800">📖 قيد القراءة الآن</text>
+  <text x="236" y="298" fill="#444" font-size="11">• فرائد الأصول — الأنصاري (ص 680)</text>
+  <text x="236" y="315" fill="#444" font-size="11">• الكافي — الكليني (ج 2، ص 45)</text>
+  <text x="236" y="332" fill="#888" font-size="11" font-style="italic">↑ WHERE status = "قيد القراءة"</text>
+
+  <!-- MOCs -->
+  <rect x="555" y="256" width="325" height="110" fill="#fdf4ff" stroke="#e9d5ff" rx="8"/>
+  <text x="571" y="278" fill="#7c3aed" font-size="13" font-weight="800">🗺️ خرائط المحتوى</text>
+  <text x="571" y="298" fill="#7c6fd3" font-size="12">⚖️ [[علم الأصول - MOC]]</text>
+  <text x="571" y="315" fill="#7c6fd3" font-size="12">📜 [[علم الفقه - MOC]]</text>
+  <text x="571" y="332" fill="#7c6fd3" font-size="12">📖 [[علم التفسير - MOC]]</text>
+
+  <!-- Row 3: Recent notes + isolated -->
+  <rect x="220" y="380" width="320" height="100" fill="#fffbeb" stroke="#fde68a" rx="8"/>
+  <text x="236" y="402" fill="#b45309" font-size="13" font-weight="800">💎 آخر 5 فوائد</text>
+  <text x="236" y="420" fill="#7c6fd3" font-size="11">• الاستصحاب في الشبهات الحكمية...</text>
+  <text x="236" y="436" fill="#7c6fd3" font-size="11">• حجية خبر الواحد عند الشيخ...</text>
+  <text x="236" y="452" fill="#888" font-size="11" font-style="italic">SORT file.ctime DESC · LIMIT 5</text>
+
+  <rect x="555" y="380" width="325" height="100" fill="#fff1f2" stroke="#fecdd3" rx="8"/>
+  <text x="571" y="402" fill="#be123c" font-size="13" font-weight="800">🔍 تحتاج ربطًا (3)</text>
+  <text x="571" y="420" fill="#888" font-size="11">• ملاحظة بلا روابط أُنشئت أمس</text>
+  <text x="571" y="436" fill="#888" font-size="11">• مسودة غير مكتملة</text>
+  <text x="571" y="452" fill="#888" font-size="11" font-style="italic">↑ length(outlinks) = 0</text>
+
+  <!-- Bottom description -->
+  <rect x="220" y="492" width="660" height="36" fill="#1f2328" rx="8"/>
+  <text x="550" y="515" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">🏠 Home Dashboard — تحدّث كلّ مقطع تلقائيًا من Dataview وTasks دون أي تدخل يدوي</text>
+</svg>

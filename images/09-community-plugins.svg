@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="system-ui,-apple-system,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="900" height="560" fill="#1a1e2e" rx="10"/>
+  <rect width="900" height="36" fill="#171b28" rx="10"/>
+  <rect y="18" width="900" height="18" fill="#171b28"/>
+  <circle cx="20" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="18" r="6" fill="#27c93f"/>
+  <text x="450" y="24" text-anchor="middle" fill="#888" font-size="12">Settings → Community plugins → Browse</text>
+
+  <!-- Settings panel -->
+  <rect x="50" y="50" width="800" height="470" fill="#1a1e2e" rx="10" stroke="#2e3450"/>
+  <rect x="50" y="50" width="200" height="470" fill="#161a28" rx="10"/>
+
+  <text x="75" y="90" fill="#888" font-size="11" font-weight="700">PLUGINS</text>
+  <rect x="60" y="96" width="180" height="24" fill="rgba(124,111,211,0.2)" rx="5"/>
+  <text x="75" y="113" fill="#c4b5fd" font-size="12" font-weight="700">🌐 Community plugins</text>
+
+  <!-- Main area: browse -->
+  <text x="270" y="80" fill="#e2e8f0" font-size="16" font-weight="800">Community plugins</text>
+
+  <!-- Search bar -->
+  <rect x="264" y="90" width="310" height="32" fill="#0f1219" stroke="#3a3f54" rx="6"/>
+  <text x="280" y="111" fill="#6b7280" font-size="13">🔍 Search plugins...</text>
+  <rect x="584" y="90" width="90" height="32" fill="#7c6fd3" rx="6"/>
+  <text x="629" y="111" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">Browse</text>
+  <rect x="582" y="88" width="94" height="36" fill="none" stroke="#dc2626" stroke-width="2" rx="7" stroke-dasharray="5,3"/>
+
+  <!-- Plugin cards grid -->
+  <!-- Card 1: Calendar -->
+  <rect x="264" y="136" width="185" height="110" fill="#0f1826" stroke="#2e3450" rx="8"/>
+  <text x="284" y="162" fill="#e2e8f0" font-size="14" font-weight="700">📅 Calendar</text>
+  <text x="284" y="180" fill="#6b7280" font-size="11">Weekly and daily</text>
+  <text x="284" y="195" fill="#6b7280" font-size="11">planner view.</text>
+  <rect x="284" y="210" width="68" height="22" fill="#7c6fd3" rx="5"/>
+  <text x="318" y="225" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">Install</text>
+
+  <!-- Card 2: Dataview -->
+  <rect x="460" y="136" width="185" height="110" fill="#0f1826" stroke="#2e3450" rx="8"/>
+  <text x="480" y="162" fill="#e2e8f0" font-size="14" font-weight="700">🗄 Dataview</text>
+  <text x="480" y="180" fill="#6b7280" font-size="11">Complex data queries</text>
+  <text x="480" y="195" fill="#6b7280" font-size="11">for your vault.</text>
+  <rect x="480" y="210" width="68" height="22" fill="#7c6fd3" rx="5"/>
+  <text x="514" y="225" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">Install</text>
+
+  <!-- Card 3: Tasks -->
+  <rect x="660" y="136" width="182" height="110" fill="#0f1826" stroke="#2e3450" rx="8"/>
+  <text x="676" y="162" fill="#e2e8f0" font-size="14" font-weight="700">✅ Tasks</text>
+  <text x="676" y="180" fill="#6b7280" font-size="11">Task management</text>
+  <text x="676" y="195" fill="#6b7280" font-size="11">across your vault.</text>
+  <rect x="676" y="210" width="68" height="22" fill="#7c6fd3" rx="5"/>
+  <text x="710" y="225" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">Install</text>
+
+  <!-- Card 4: Templater -->
+  <rect x="264" y="258" width="185" height="110" fill="#0f1826" stroke="#2e3450" rx="8"/>
+  <text x="284" y="284" fill="#e2e8f0" font-size="13" font-weight="700">📋 Templater</text>
+  <text x="284" y="302" fill="#6b7280" font-size="11">Advanced template</text>
+  <text x="284" y="317" fill="#6b7280" font-size="11">engine.</text>
+  <rect x="284" y="330" width="68" height="22" fill="#7c6fd3" rx="5"/>
+  <text x="318" y="345" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">Install</text>
+
+  <!-- Card 5: Kanban -->
+  <rect x="460" y="258" width="185" height="110" fill="#0f1826" stroke="#2e3450" rx="8"/>
+  <text x="480" y="284" fill="#e2e8f0" font-size="13" font-weight="700">📌 Kanban</text>
+  <text x="480" y="302" fill="#6b7280" font-size="11">Kanban boards for</text>
+  <text x="480" y="317" fill="#6b7280" font-size="11">your vault.</text>
+  <rect x="480" y="330" width="68" height="22" fill="#7c6fd3" rx="5"/>
+  <text x="514" y="345" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">Install</text>
+
+  <!-- Card 6: Obsidian Git -->
+  <rect x="660" y="258" width="182" height="110" fill="#0f1826" stroke="#2e3450" rx="8"/>
+  <text x="676" y="284" fill="#e2e8f0" font-size="13" font-weight="700">🔄 Obsidian Git</text>
+  <text x="676" y="302" fill="#6b7280" font-size="11">Backup vault to</text>
+  <text x="676" y="317" fill="#6b7280" font-size="11">GitHub.</text>
+  <rect x="676" y="330" width="68" height="22" fill="#7c6fd3" rx="5"/>
+  <text x="710" y="345" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">Install</text>
+
+  <!-- Annotation -->
+  <rect x="264" y="388" width="578" height="54" fill="rgba(124,111,211,0.1)" stroke="rgba(124,111,211,0.4)" rx="8"/>
+  <text x="553" y="412" text-anchor="middle" fill="#c4b5fd" font-size="13" font-weight="800">اضغط Install ثم Enable لكل إضافة</text>
+  <text x="553" y="432" text-anchor="middle" fill="#6b7280" font-size="12">الإضافات الأهم: Calendar · Dataview · Tasks · Templater · Kanban</text>
+</svg>

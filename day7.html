@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اليوم السابع · Sync و Backup والصيانة طويلة الأمد — دورة Obsidian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;900&family=Tajawal:wght@300;400;500;700;900&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero">
+  <span class="hero-badge">🗓️ اليوم السابع — ساعتان ونصف</span>
+  <h1>Sync و Backup<br>والصيانة طويلة الأمد</h1>
+  <p class="hero-sub">
+    اليوم الأخير: نؤمّن النظام. تزامن بين أجهزتك، نسخ احتياطي آمن،
+    وروتين مراجعة يجعل Second Brain يعيش ويتطوّر معك لسنوات — لا يتحوّل إلى مقبرة ملاحظات.
+  </p>
+</header>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <div class="topnav-brand">دورة Obsidian</div>
+    <a href="index.html">الرئيسية</a>
+    <a href="day1.html">اليوم 1</a>
+    <a href="day2.html">اليوم 2</a>
+    <a href="day3.html">اليوم 3</a>
+    <a href="day4.html">اليوم 4</a>
+    <a href="day5.html">اليوم 5</a>
+    <a href="day6.html">اليوم 6</a>
+    <a href="day7.html" class="active">اليوم 7</a>
+  </div>
+</nav>
+
+<main>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:rgba(239,68,68,0.2);color:#fca5a5;">📘</div>
+      <div>
+        <h2 class="section-title">أولًا · الشرح المفاهيمي</h2>
+        <p class="section-subtitle">استدامة النظام هي الامتحان الحقيقي</p>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h2>🔹 لماذا Sync و Backup شيئان مختلفان؟</h2>
+      <div class="feat-grid">
+        <div class="feat-item">
+          <h4>Sync (التزامن)</h4>
+          <p>تحديث فوري بين أجهزتك — الكمبيوتر، الجوال، اللوحي. تعديل على جهاز = تحديث على كل الأجهزة.</p>
+        </div>
+        <div class="feat-item">
+          <h4>Backup (النسخ الاحتياطي)</h4>
+          <p>نسخ <em>منفصلة</em> تحفظ حالة النظام في نقاط زمنية. تحميك من الحذف الخاطئ والأعطال.</p>
+        </div>
+      </div>
+      <div class="info-box danger">
+        <div class="info-box-title">⚠️ تحذير حيوي</div>
+        <strong>التزامن ليس نسخًا احتياطيًا</strong>. إذا حذفت ملفًا عن طريق الخطأ، سينتشر الحذف
+        إلى كل أجهزتك فورًا. لا بد من نظام backup مستقل.
+      </div>
+
+      <h2>🔹 خيارات التزامن</h2>
+      <ul>
+        <li><strong>Obsidian Sync (المدفوع)</strong>: رسمي من الشركة، مشفّر end-to-end، يحتفظ بسجل نسخ، لا يحتاج إعدادًا.</li>
+        <li><strong>iCloud / Google Drive / OneDrive</strong>: مجاني لكن يسبّب تعارضات أحيانًا، ويخزّن متنقّلاتك في السحابة.</li>
+        <li><strong>Syncthing (مفتوح المصدر)</strong>: تزامن مباشر بين أجهزتك بدون سحابة — خصوصية تامّة، لكن يحتاج إعدادًا.</li>
+        <li><strong>Git</strong>: تحكّم كامل بالتاريخ، ممتاز للمحترفين، يحتاج معرفة ببعض الأوامر.</li>
+      </ul>
+
+      <h2>🔹 قاعدة 3-2-1 للنسخ الاحتياطي</h2>
+      <p>قاعدة ذهبية في عالم حفظ البيانات:</p>
+      <ul>
+        <li><strong>3</strong> نسخ من بياناتك</li>
+        <li><strong>2</strong> وسائط تخزين مختلفة (قرص داخلي + خارجي مثلًا)</li>
+        <li><strong>1</strong> نسخة خارج المنزل (سحابة أو قرص عند أحد الأقارب)</li>
+      </ul>
+
+      <h2>🔹 المراجعة: الطقس المقدّس</h2>
+      <p>
+        النظام الذي لا يُراجَع يموت. Obsidian ليس سحرًا — هو أداة. <strong>المراجعة الدورية</strong>
+        هي التي تبقيه حيًّا وتكتشف الأنماط فيه.
+      </p>
+      <ul>
+        <li><strong>مراجعة يومية</strong> (5 دقائق): قبل النوم — ماذا تعلّمت اليوم؟</li>
+        <li><strong>مراجعة أسبوعية</strong> (30 دقيقة): نهاية الأسبوع — ماذا أنجزت؟ ما يحتاج متابعة؟</li>
+        <li><strong>مراجعة شهرية</strong> (ساعتان): ماذا تغيّر في المشاريع؟ هل يحتاج النظام ضبطًا؟</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:rgba(6,182,212,0.2);color:#67e8f9;">⚙️</div>
+      <div>
+        <h2 class="section-title">ثانيًا · التطبيق العملي خطوة بخطوة</h2>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h3>☁️ أ. خيار التزامن الموصى به — Obsidian Sync</h3>
+      <ol class="steps-list">
+        <li>افتح Settings → Account → Sign up / Sign in</li>
+        <li>اشترك في خدمة Sync (حوالي 4$ شهريًا)</li>
+        <li>من Settings → Sync → Create new remote vault</li>
+        <li>اختر اسمًا وكلمة مرور للتشفير</li>
+        <li>على جهازك الثاني: ثبّت Obsidian → Login → Open remote vault → اختر الـ vault الذي أنشأته</li>
+      </ol>
+
+      <h3>🆓 ب. خيار مجاني — Syncthing</h3>
+      <ol class="steps-list">
+        <li>ثبّت Syncthing من <code>syncthing.net</code> على كل أجهزتك</li>
+        <li>على الكمبيوتر: افتح واجهة Syncthing في المتصفح (localhost:8384)</li>
+        <li>أضف مجلد Vault كـ Shared Folder</li>
+        <li>على الجهاز الآخر: اقبل دعوة المشاركة</li>
+        <li>المجلد سيتزامن تلقائيًا عبر الشبكة المحلية (بدون سحابة)</li>
+      </ol>
+
+      <div class="info-box warn">
+        <div class="info-box-title">📱 للتزامن مع الجوال</div>
+        لأندرويد: <strong>Syncthing</strong> يعمل ممتازًا. لآيفون: Obsidian Sync أو iCloud (مع حذر من التعارضات).
+      </div>
+
+      <h3>💾 ج. إعداد Git كطبقة نسخ احتياطي</h3>
+      <p>هذا يمنحك <strong>تاريخ كامل</strong> لكل تغيير يحدث في نظامك.</p>
+      <ol class="steps-list">
+        <li>ثبّت Git على جهازك من <code>git-scm.com</code></li>
+        <li>في مجلد الـ Vault افتح Terminal واكتب:
+          <pre><code>git init
+git add .
+git commit -m "نسخة أولية من Second Brain"</code></pre>
+        </li>
+        <li>أنشئ حسابًا على GitHub أو GitLab (خاصًا — private repo)</li>
+        <li>اربطه:
+          <pre><code>git remote add origin https://github.com/username/second-brain.git
+git push -u origin main</code></pre>
+        </li>
+        <li>ثبّت إضافة <strong>Obsidian Git</strong> من Community Plugins</li>
+        <li>فعّلها ثم من إعداداتها: <code>Auto-backup every: 15 minutes</code></li>
+        <li>الآن كل 15 دقيقة يُحفظ commit تلقائيًا وتُرفع النسخة إلى GitHub</li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/15-git-sync.svg" alt="إعدادات Obsidian Git plugin لنسخ احتياطي تلقائي">
+        <figcaption>🔄 Obsidian Git Settings — نسخ تلقائي كل 15 دقيقة إلى GitHub مع سجل تاريخي كامل لكل تغيير</figcaption>
+      </figure>
+
+      <h3>🗂️ د. نسخة احتياطية محليّة على قرص خارجي</h3>
+      <ol class="steps-list">
+        <li>جهّز قرصًا خارجيًا مخصّصًا</li>
+        <li>على Windows: استخدم أداة مدمجة <strong>File History</strong> أو <code>Robocopy</code></li>
+        <li>على Mac: فعّل <strong>Time Machine</strong></li>
+        <li>جدولها لتعمل أسبوعيًا تلقائيًا</li>
+        <li>تحقّق شهريًا أن النسخة قابلة للاستعادة (افتح نسخة قديمة فعلًا)</li>
+      </ol>
+
+      <h3>🔁 هـ. إنشاء قوالب المراجعة</h3>
+
+      <figure class="screenshot">
+        <img src="images/16-template-insert.svg" alt="إدراج قالب المراجعة الأسبوعية في ملاحظة جديدة">
+        <figcaption>📋 إدراج قالب المراجعة عبر Ctrl+P → Insert template — الهيكل يظهر فورًا وكل ما عليك ملء الحقول</figcaption>
+      </figure>
+
+      <p>أنشئ في مجلد <code>99 - Templates</code> ثلاثة قوالب:</p>
+
+      <h4>قالب: <code>مراجعة أسبوعية</code></h4>
+<pre><code># مراجعة أسبوعية — {{date:YYYY-MM-DD}}
+
+## 🏆 أبرز إنجازات الأسبوع
+
+
+## 📚 ما قرأت / تعلّمت
+
+
+## 🔥 المشاريع النشطة
+```dataview
+LIST status
+FROM "03 - Projects"
+WHERE type = "project" AND status != "منجز"
+```
+
+## ✅ المهام المستحقّة الأسبوع القادم
+```tasks
+not done
+due after today
+due before in 7 days
+```
+
+## 📝 ملاحظات أُنشئت هذا الأسبوع
+```dataview
+LIST file.link
+FROM "02 - Notes"
+WHERE file.ctime >= date(today) - dur(7 days)
+```
+
+## 🔍 ملاحظات تحتاج تنقيحًا
+
+
+## 🎯 أهداف الأسبوع القادم
+- [ ]
+- [ ]
+- [ ]
+
+#مراجعة/أسبوعية</code></pre>
+
+      <h4>قالب: <code>مراجعة شهرية</code></h4>
+<pre><code># مراجعة شهرية — {{date:YYYY-MM}}
+
+## 🏆 أهم إنجاز الشهر
+
+
+## 📊 إحصائيات
+- عدد الملاحظات الجديدة: `= length(this.file.inlinks)`
+- عدد الدروس: ...
+- عدد الفوائد: ...
+- عدد الكتب المقروءة: ...
+
+## 📚 الكتب المنجَزة
+```dataview
+LIST author
+FROM "05 - Resources"
+WHERE type = "كتاب" AND status = "تم" AND finished >= date("{{date:YYYY-MM-01}}")
+```
+
+## 🔬 المشاريع
+- منجزة:
+- مؤجّلة:
+- مستجدّة:
+
+## 🧹 تنظيف النظام
+- [ ] أرشفة المشاريع المنجَزة
+- [ ] مراجعة الملاحظات المعزولة
+- [ ] تحديث MOCs
+- [ ] حذف الإضافات غير المستخدمة
+- [ ] التحقّق من النسخة الاحتياطية
+
+## 🎯 نوايا الشهر القادم
+- [ ]
+- [ ]
+
+#مراجعة/شهرية</code></pre>
+
+      <h3>📅 و. جدولة المراجعات كمهام متكرّرة</h3>
+      <p>في ملاحظة <code>✅ مركز المهام</code> أضف:</p>
+<pre><code>- [ ] مراجعة يومية 📅 {{date:YYYY-MM-DD}} 🔁 every day
+- [ ] مراجعة أسبوعية 📅 جمعة هذا الأسبوع 🔁 every friday
+- [ ] مراجعة شهرية 📅 آخر سبت من الشهر 🔁 every month</code></pre>
+
+      <h3>🧘 ز. روتين مراجعة الملاحظات المعزولة</h3>
+      <ol class="steps-list">
+        <li>في كل مراجعة أسبوعية، افتح استعلام الملاحظات المعزولة</li>
+        <li>خصّص 10-15 دقيقة لربط أكبر عدد منها</li>
+        <li>إن لم تستطع ربطها بشيء، فغالبًا هي ملاحظة لا قيمة لها → احذفها</li>
+        <li>هذه الممارسة وحدها تصنع فارقًا جوهريًا على المدى البعيد</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:rgba(245,158,11,0.2);color:#fcd34d;">🎓</div>
+      <div>
+        <h2 class="section-title">ثالثًا · نصائح المحترفين</h2>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h3>✅ قواعد الاستدامة</h3>
+      <ul>
+        <li><strong>نظامك يجب أن يخدمك، لا العكس</strong>: إن صرت تخدم النظام (ترتيب، إصلاح، تعديل)، فالنظام فشل.</li>
+        <li><strong>الإضافة الجديدة بتجربة أسبوع</strong>: إن لم تستخدمها فعلًا خلال 7 أيام، احذفها.</li>
+        <li><strong>التحسين المستمرّ لا الإعادة من الصفر</strong>: لا تعد بناء الـ Vault كل 6 أشهر — حدّث النظام الحالي.</li>
+        <li><strong>لا تخف من الحذف</strong>: كل ملاحظة لم تمسّها منذ سنتين ولا روابط لها = احذفها.</li>
+        <li><strong>قيمة النظام في الاستخدام</strong>: أفضل نظام استُخدم يوميًا ستة أشهر > أفضل نظام مثالي لم يُستخدم.</li>
+      </ul>
+
+      <h3>✅ قواعد النسخ الاحتياطي</h3>
+      <ul>
+        <li><strong>اختبر الاستعادة فعليًا</strong>: افتح نسخة احتياطية قديمة مرة في الشهر وتأكّد أنها سليمة.</li>
+        <li><strong>لا تعتمد طبقة واحدة</strong>: طبقتان على الأقل (سحابة + قرص خارجي، أو Git + Sync).</li>
+        <li><strong>احتفظ بنسخة شهرية معزولة</strong>: في حال تعرّض نظامك لبرمجيات خبيثة، ستحتاج لنسخة قديمة غير متأثرة.</li>
+      </ul>
+
+      <h3>❌ أخطاء قاتلة يجب تجنّبها</h3>
+      <div class="feat-grid">
+        <div class="feat-item">
+          <h4>الاعتماد على iCloud فقط</h4>
+          <p>iCloud ليس نسخة احتياطية — حذفُك للملف يحذفه من السحابة أيضًا.</p>
+        </div>
+        <div class="feat-item">
+          <h4>تجاهل المراجعات</h4>
+          <p>الذي يلغي مراجعته الأسبوعية مرتين متتاليتين = خسر النظام.</p>
+        </div>
+        <div class="feat-item">
+          <h4>تعديل النظام باستمرار</h4>
+          <p>الفوضى الحقيقية تنبع من كثرة التعديل — ثبّت قرارات النظام، وكرّسه لشهرين قبل أي تغيير.</p>
+        </div>
+        <div class="feat-item">
+          <h4>نسيان اختبار Restore</h4>
+          <p>نسخة احتياطية لم تُختبر = غير موجودة.</p>
+        </div>
+      </div>
+
+      <div class="info-box success">
+        <div class="info-box-title">🏆 حكمة المحترفين</div>
+        <strong>الصيانة ليست عبئًا — هي جزء من العمل المعرفي نفسه</strong>.
+        حين تراجع نظامك، أنت تراجع <em>أفكارك</em>. الاستقرار الخارجي للنظام ينعكس استقرارًا داخليًا في التفكير.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="exercise">
+      <h3>واجب اليوم السابع (الختامي)</h3>
+      <ol>
+        <li>اختر آلية التزامن المناسبة لك (Obsidian Sync / Syncthing / iCloud) وفعّلها بين جهازين على الأقل</li>
+        <li>فعّل <strong>Git</strong> كطبقة backup تلقائية مع إضافة Obsidian Git</li>
+        <li>اعمل نسخة احتياطية يدوية على قرص خارجي (اختبار عملي لخطوات الاستعادة)</li>
+        <li>أنشئ <strong>قالب المراجعة الأسبوعية</strong> و<strong>قالب المراجعة الشهرية</strong> كما هو أعلاه</li>
+        <li>نفّذ <strong>مراجعتك الأسبوعية الأولى</strong> فعلًا — لا تؤجّلها</li>
+        <li>أضف مهام المراجعة المتكرّرة إلى مركز المهام</li>
+        <li>قارن Graph View في هذه اللحظة بلقطة اليوم الأول — وشاهد ما بنيته</li>
+      </ol>
+    </div>
+
+    <div class="content-block" style="margin-top:40px;text-align:center;padding:48px 32px;border:1px solid rgba(124,58,237,0.35);background:linear-gradient(135deg,rgba(124,58,237,0.08),rgba(6,182,212,0.06));">
+      <h2 style="border:none;padding:0;margin-bottom:16px;">🎉 مبروك — أنجزت الدورة</h2>
+      <p style="max-width:680px;margin:0 auto 20px;font-size:17px;">
+        بنيت في سبعة أيام نظامًا معرفيًا كاملًا: Vault منظّم، ملاحظات ذرّية مترابطة،
+        قوالب جاهزة، Dataview ينعش المعلومات ديناميكيًا، Kanban لمشاريعك،
+        MOCs تربط المعنى، Dashboard يجمع كل شيء، وأخيرًا نظام Sync وBackup وصيانة.
+      </p>
+      <p style="max-width:680px;margin:0 auto 28px;color:rgba(255,255,255,0.7);">
+        لا تتوقّف هنا — المفتاح الآن <strong>الاستخدام اليومي</strong> والمراجعة المنتظمة.
+        بعد ستة أشهر، عد إلى هذه الدورة وستجد نفسك تحوّلت من متعلّم إلى بانٍ حقيقي لنظام Second Brain.
+      </p>
+      <a href="index.html" class="day-cta" style="font-size:15px;padding:14px 30px;">العودة إلى الصفحة الرئيسية</a>
+    </div>
+  </section>
+
+  <nav class="page-nav">
+    <a href="day6.html" class="prev">
+      <span class="nav-label">→ السابق</span>
+      <span class="nav-title">اليوم 6 · MOCs و Dashboards</span>
+    </a>
+    <a href="index.html" class="next">
+      <span class="nav-label">نهاية الدورة ←</span>
+      <span class="nav-title">الرئيسية</span>
+    </a>
+  </nav>
+
+</main>
+
+<footer>
+  <p>📓 <strong>دورة Obsidian الاحترافية</strong> · اليوم السابع · الصيانة طويلة الأمد</p>
+  <p style="margin-top:8px;opacity:0.7;">7 أيام · 40+ مفهومًا · نظام Second Brain متكامل</p>
+</footer>
+
+</body>
+</html>

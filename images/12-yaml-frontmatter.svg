@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Consolas','Monaco',monospace,system-ui">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="560" fill="#1e1e2e" rx="10"/>
+  <rect width="900" height="36" fill="#181825" rx="10"/>
+  <rect y="18" width="900" height="18" fill="#181825"/>
+  <circle cx="20" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="18" r="6" fill="#27c93f"/>
+  <text x="450" y="24" text-anchor="middle" fill="#6c7086" font-size="12">فرائد الأصول — Source mode</text>
+
+  <!-- Left strip -->
+  <rect x="0" y="36" width="44" height="524" fill="#181825"/>
+
+  <!-- Line numbers -->
+  <rect x="44" y="36" width="856" height="524" fill="#1e1e2e"/>
+  <g fill="#45475a" font-size="13" text-anchor="end">
+    <text x="78" y="74">1</text><text x="78" y="95">2</text><text x="78" y="116">3</text>
+    <text x="78" y="137">4</text><text x="78" y="158">5</text><text x="78" y="179">6</text>
+    <text x="78" y="200">7</text><text x="78" y="221">8</text><text x="78" y="242">9</text>
+    <text x="78" y="263">10</text><text x="78" y="284">11</text><text x="78" y="305">12</text>
+    <text x="78" y="326">13</text><text x="78" y="347">14</text>
+    <text x="78" y="390">15</text><text x="78" y="411">16</text>
+  </g>
+
+  <!-- YAML block highlight background -->
+  <rect x="92" y="52" width="650" height="278" fill="rgba(139,233,253,0.04)" stroke="rgba(139,233,253,0.1)" rx="4"/>
+
+  <!-- YAML content -->
+  <text x="100" y="74" fill="#89dceb" font-size="13">---</text>
+  <text x="100" y="95" fill="#cba6f7" font-size="13">type<tspan fill="#cdd6f4">: </tspan><tspan fill="#a6e3a1">"كتاب"</tspan></text>
+  <text x="100" y="116" fill="#cba6f7" font-size="13">title<tspan fill="#cdd6f4">: </tspan><tspan fill="#a6e3a1">"فرائد الأصول"</tspan></text>
+  <text x="100" y="137" fill="#cba6f7" font-size="13">author<tspan fill="#cdd6f4">: </tspan><tspan fill="#a6e3a1">"الشيخ مرتضى الأنصاري"</tspan></text>
+  <text x="100" y="158" fill="#cba6f7" font-size="13">category<tspan fill="#cdd6f4">: </tspan><tspan fill="#a6e3a1">"أصول"</tspan></text>
+  <text x="100" y="179" fill="#cba6f7" font-size="13">status<tspan fill="#cdd6f4">: </tspan><tspan fill="#a6e3a1">"تم"</tspan></text>
+  <text x="100" y="200" fill="#cba6f7" font-size="13">rating<tspan fill="#cdd6f4">: </tspan><tspan fill="#fab387">5</tspan></text>
+  <text x="100" y="221" fill="#cba6f7" font-size="13">started<tspan fill="#cdd6f4">: </tspan><tspan fill="#89b4fa">2025-11-10</tspan></text>
+  <text x="100" y="242" fill="#cba6f7" font-size="13">finished<tspan fill="#cdd6f4">: </tspan><tspan fill="#89b4fa">2026-02-15</tspan></text>
+  <text x="100" y="263" fill="#cba6f7" font-size="13">pages<tspan fill="#cdd6f4">: </tspan><tspan fill="#fab387">1240</tspan></text>
+  <text x="100" y="284" fill="#cba6f7" font-size="13">tags<tspan fill="#cdd6f4">: </tspan><tspan fill="#cdd6f4">[</tspan><tspan fill="#a6e3a1">أصول</tspan><tspan fill="#cdd6f4">, </tspan><tspan fill="#a6e3a1">قاعدة</tspan><tspan fill="#cdd6f4">, </tspan><tspan fill="#a6e3a1">تراث</tspan><tspan fill="#cdd6f4">]</tspan></text>
+  <text x="100" y="305" fill="#89dceb" font-size="13">---</text>
+
+  <!-- Empty line -->
+  <text x="100" y="326" fill="#45475a" font-size="13">⸺</text>
+
+  <!-- Note content below YAML -->
+  <text x="100" y="365" fill="#cdd6f4" font-size="15" font-weight="700"># فرائد الأصول</text>
+  <text x="100" y="390" fill="#a6adc8" font-size="13">## مقدمة</text>
+  <text x="100" y="411" fill="#6c7086" font-size="13">كتاب الشيخ الأنصاري في علم أصول الفقه...</text>
+
+  <!-- Annotations on right side -->
+  <rect x="770" y="52" width="120" height="278" fill="rgba(203,166,247,0.08)" stroke="rgba(203,166,247,0.2)" rx="6"/>
+  <line x1="752" y1="95" x2="766" y2="95" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="780" y="80" fill="#cba6f7" font-size="10" font-weight="700">الحقول</text>
+  <text x="780" y="95" fill="#6c7086" font-size="10">(keys)</text>
+
+  <line x1="752" y1="200" x2="766" y2="200" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="780" y="196" fill="#fab387" font-size="10" font-weight="700">أرقام</text>
+
+  <line x1="752" y1="179" x2="766" y2="179" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="780" y="175" fill="#a6e3a1" font-size="10" font-weight="700">نصوص</text>
+
+  <line x1="752" y1="221" x2="766" y2="221" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="780" y="217" fill="#89b4fa" font-size="10" font-weight="700">تواريخ</text>
+
+  <!-- Bottom annotation -->
+  <rect x="92" y="430" width="650" height="60" fill="rgba(166,227,161,0.08)" stroke="rgba(166,227,161,0.3)" rx="6"/>
+  <text x="417" y="455" text-anchor="middle" fill="#a6e3a1" font-size="12" font-weight="700">هذا الـ YAML هو ما يجعل Dataview يقرأ ملاحظتك كقاعدة بيانات</text>
+  <text x="417" y="475" text-anchor="middle" fill="#6c7086" font-size="11">الحقول بين --- --- قابلة للبحث والفلترة والاستعلام</text>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="system-ui,-apple-system,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="560" fill="#f9f9f9" rx="10"/>
+  <rect width="900" height="36" fill="#e8e8ea" rx="10"/>
+  <rect y="18" width="900" height="18" fill="#e8e8ea"/>
+  <circle cx="20" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="18" r="6" fill="#27c93f"/>
+
+  <!-- Left icon strip -->
+  <rect x="0" y="36" width="44" height="524" fill="#e2e2e5"/>
+  <text x="22" y="72" text-anchor="middle" fill="#7c6fd3" font-size="18">📁</text>
+  <text x="22" y="108" text-anchor="middle" fill="#555" font-size="18">🔍</text>
+  <text x="22" y="144" text-anchor="middle" fill="#555" font-size="18">🕸</text>
+
+  <!-- File explorer panel -->
+  <rect x="44" y="36" width="280" height="524" fill="#f5f5f7" stroke="#e0e0e0"/>
+  <rect x="44" y="36" width="280" height="34" fill="#eeeef0"/>
+  <text x="184" y="59" text-anchor="middle" fill="#333" font-size="13" font-weight="700">Files</text>
+
+  <!-- Vault root -->
+  <text x="58" y="98" fill="#1f2328" font-size="13" font-weight="700">📓 Second Brain</text>
+
+  <!-- Folder rows -->
+  <rect x="44" y="104" width="280" height="26" fill="rgba(124,111,211,0.08)"/>
+  <text x="68" y="122" fill="#7c6fd3" font-size="12" font-weight="700">📥 00 - Inbox</text>
+
+  <text x="68" y="148" fill="#444" font-size="12">📅 01 - Daily Notes</text>
+  <text x="68" y="172" fill="#444" font-size="12">📝 02 - Notes</text>
+  <text x="68" y="196" fill="#444" font-size="12">🗂 03 - Projects</text>
+  <text x="68" y="220" fill="#444" font-size="12">🏛 04 - Areas</text>
+  <text x="68" y="244" fill="#444" font-size="12">📚 05 - Resources</text>
+  <text x="68" y="268" fill="#444" font-size="12">🗃 06 - Archive</text>
+  <text x="68" y="292" fill="#444" font-size="12">📐 99 - Templates</text>
+  <text x="68" y="316" fill="#444" font-size="12">🖼 _Attachments</text>
+
+  <line x1="58" y1="104" x2="58" y2="316" stroke="#ccc" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <!-- Right side explanation -->
+  <rect x="360" y="60" width="500" height="440" fill="#ffffff" stroke="#e0e0e0" rx="10"/>
+  <text x="610" y="92" text-anchor="middle" fill="#1f2328" font-size="16" font-weight="800">هيكل Vault المثالي</text>
+
+  <!-- Explanation items -->
+  <g font-size="13">
+    <rect x="380" y="108" width="460" height="36" fill="#fdf4ff" rx="7"/>
+    <text x="400" y="130" fill="#7c6fd3" font-weight="700">00 - Inbox</text>
+    <text x="580" y="130" fill="#444">← مدخل كل فكرة جديدة</text>
+
+    <rect x="380" y="152" width="460" height="36" fill="#f0fdf4" rx="7"/>
+    <text x="400" y="174" fill="#059669" font-weight="700">01 - Daily Notes</text>
+    <text x="600" y="174" fill="#444">← الملاحظات اليومية</text>
+
+    <rect x="380" y="196" width="460" height="36" fill="#eff6ff" rx="7"/>
+    <text x="400" y="218" fill="#2563eb" font-weight="700">02 - Notes</text>
+    <text x="550" y="218" fill="#444">← الملاحظات الدائمة الذرية</text>
+
+    <rect x="380" y="240" width="460" height="36" fill="#fff7ed" rx="7"/>
+    <text x="400" y="262" fill="#ea580c" font-weight="700">03 - Projects</text>
+    <text x="570" y="262" fill="#444">← المشاريع النشطة</text>
+
+    <rect x="380" y="284" width="460" height="36" fill="#fefce8" rx="7"/>
+    <text x="400" y="306" fill="#ca8a04" font-weight="700">04 - Areas</text>
+    <text x="556" y="306" fill="#444">← المجالات الدائمة (فقه، أصول...)</text>
+
+    <rect x="380" y="328" width="460" height="36" fill="#f0fdf4" rx="7"/>
+    <text x="400" y="350" fill="#059669" font-weight="700">05 - Resources</text>
+    <text x="590" y="350" fill="#444">← الكتب والمراجع</text>
+
+    <rect x="380" y="372" width="460" height="36" fill="#f9fafb" rx="7"/>
+    <text x="400" y="394" fill="#6b7280" font-weight="700">06 - Archive</text>
+    <text x="570" y="394" fill="#444">← ما انتهى منه</text>
+
+    <rect x="380" y="416" width="460" height="36" fill="#fdf4ff" rx="7"/>
+    <text x="400" y="438" fill="#7c6fd3" font-weight="700">99 - Templates</text>
+    <text x="580" y="438" fill="#444">← القوالب الجاهزة</text>
+  </g>
+
+  <!-- Arrow from folder panel to explanation -->
+  <line x1="326" y1="200" x2="355" y2="200" stroke="#dc2626" stroke-width="2" marker-end="url(#arr)"/>
+</svg>

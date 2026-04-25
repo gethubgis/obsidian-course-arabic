@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="system-ui,-apple-system,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="900" height="560" fill="#1a1e2e" rx="10"/>
+  <rect width="900" height="36" fill="#171b28" rx="10"/>
+  <rect y="18" width="900" height="18" fill="#171b28"/>
+  <circle cx="20" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="18" r="6" fill="#27c93f"/>
+  <text x="450" y="24" text-anchor="middle" fill="#888" font-size="12">Settings → Community plugins → Obsidian Git</text>
+
+  <rect x="50" y="50" width="800" height="470" fill="#1a1e2e" rx="10" stroke="#2e3450"/>
+  <rect x="50" y="50" width="200" height="470" fill="#161a28" rx="10"/>
+
+  <text x="75" y="90" fill="#888" font-size="11" font-weight="700">PLUGINS</text>
+  <text x="75" y="113" fill="#aaa" font-size="12">📅 Calendar</text>
+  <text x="75" y="133" fill="#aaa" font-size="12">🗄 Dataview</text>
+  <text x="75" y="153" fill="#aaa" font-size="12">✅ Tasks</text>
+  <rect x="60" y="160" width="180" height="24" fill="rgba(124,111,211,0.25)" rx="5"/>
+  <text x="75" y="177" fill="#c4b5fd" font-size="12" font-weight="700">🔄 Obsidian Git</text>
+  <text x="75" y="200" fill="#aaa" font-size="12">📌 Kanban</text>
+
+  <!-- Main content -->
+  <text x="270" y="80" fill="#e2e8f0" font-size="17" font-weight="800">Obsidian Git Settings</text>
+
+  <!-- Auto-backup interval -->
+  <text x="270" y="118" fill="#e2e8f0" font-size="13" font-weight="700">Auto backup interval (minutes)</text>
+  <rect x="270" y="126" width="200" height="30" fill="#0f1219" stroke="#3a3f54" rx="6"/>
+  <text x="286" y="146" fill="#a78bfa" font-size="14" font-weight="700">15</text>
+  <rect x="268" y="124" width="204" height="34" fill="none" stroke="#dc2626" stroke-width="2" rx="7" stroke-dasharray="5,3"/>
+  <text x="480" y="146" fill="#6b7280" font-size="12">← نسخ احتياطي كل 15 دقيقة</text>
+
+  <!-- Auto push -->
+  <text x="270" y="178" fill="#e2e8f0" font-size="13" font-weight="700">Auto push on backup</text>
+  <rect x="278" y="186" width="40" height="22" fill="#7c6fd3" rx="11"/>
+  <circle cx="308" cy="197" r="9" fill="white"/>
+  <text x="326" y="200" fill="#6b7280" font-size="12">← رفع تلقائي إلى GitHub</text>
+
+  <!-- Commit message -->
+  <text x="270" y="230" fill="#e2e8f0" font-size="13" font-weight="700">Commit message template</text>
+  <rect x="270" y="238" width="540" height="30" fill="#0f1219" stroke="#3a3f54" rx="6"/>
+  <text x="286" y="258" fill="#a6e3a1" font-size="12" font-family="monospace">vault backup: {{date}} {{time}}</text>
+
+  <!-- Pull on startup -->
+  <text x="270" y="290" fill="#e2e8f0" font-size="13" font-weight="700">Pull updates on Obsidian startup</text>
+  <rect x="278" y="298" width="40" height="22" fill="#7c6fd3" rx="11"/>
+  <circle cx="308" cy="309" r="9" fill="white"/>
+
+  <!-- Status bar info -->
+  <rect x="270" y="340" width="540" height="70" fill="rgba(166,227,161,0.08)" stroke="rgba(166,227,161,0.3)" rx="8"/>
+  <text x="540" y="364" text-anchor="middle" fill="#a6e3a1" font-size="13" font-weight="800">بعد الإعداد — شريط الحالة يُظهر:</text>
+  <rect x="290" y="374" width="500" height="26" fill="#0f1219" stroke="#2d3748" rx="5"/>
+  <text x="310" y="391" fill="#a6e3a1" font-size="11" font-family="monospace">Git: ✓ Pushed 3 min ago  |  Next backup in 12 min</text>
+
+  <!-- Diagram: local → GitHub -->
+  <rect x="270" y="428" width="140" height="60" fill="#1f2937" stroke="#374151" rx="8"/>
+  <text x="340" y="452" text-anchor="middle" fill="#e2e8f0" font-size="12">💻 جهازك</text>
+  <text x="340" y="470" text-anchor="middle" fill="#6b7280" font-size="10">Second Brain/</text>
+
+  <line x1="414" y1="458" x2="480" y2="458" stroke="#7c6fd3" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="447" y="450" text-anchor="middle" fill="#c4b5fd" font-size="10">auto push</text>
+
+  <rect x="484" y="428" width="140" height="60" fill="#1f2937" stroke="#374151" rx="8"/>
+  <text x="554" y="452" text-anchor="middle" fill="#e2e8f0" font-size="12">☁️ GitHub</text>
+  <text x="554" y="470" text-anchor="middle" fill="#6b7280" font-size="10">private repo</text>
+
+  <line x1="628" y1="458" x2="694" y2="458" stroke="#7c6fd3" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="661" y="450" text-anchor="middle" fill="#c4b5fd" font-size="10">history</text>
+
+  <rect x="698" y="428" width="112" height="60" fill="#1f2937" stroke="#374151" rx="8"/>
+  <text x="754" y="449" text-anchor="middle" fill="#e2e8f0" font-size="10">🕐 سجل كامل</text>
+  <text x="754" y="465" text-anchor="middle" fill="#6b7280" font-size="10">لكل تغيير</text>
+  <text x="754" y="480" text-anchor="middle" fill="#6b7280" font-size="10">على مدى سنوات</text>
+</svg>

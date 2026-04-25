@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="system-ui,-apple-system,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="560" fill="#f0f0f5" rx="10"/>
+  <rect width="900" height="36" fill="#e0e0e8" rx="10"/>
+  <rect y="18" width="900" height="18" fill="#e0e0e8"/>
+  <circle cx="20" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="18" r="6" fill="#27c93f"/>
+  <text x="450" y="24" text-anchor="middle" fill="#666" font-size="12">📖 مشروع تلخيص فرائد الأصول — Kanban</text>
+
+  <!-- Board title -->
+  <text x="30" y="72" fill="#1f2328" font-size="18" font-weight="800">📖 مشروع تلخيص فرائد الأصول</text>
+
+  <!-- Column 1: Inbox -->
+  <rect x="20" y="86" width="200" height="430" fill="#e8e8ef" rx="10"/>
+  <rect x="20" y="86" width="200" height="40" fill="#d0d0da" rx="10"/>
+  <rect x="20" y="110" width="200" height="16" fill="#d0d0da"/>
+  <text x="120" y="112" text-anchor="middle" fill="#444" font-size="13" font-weight="700">💡 أفكار</text>
+  <rect x="188" y="93" width="22" height="22" fill="#c0c0ca" rx="5"/>
+  <text x="199" y="109" text-anchor="middle" fill="#666" font-size="11">3</text>
+
+  <!-- Col1 cards -->
+  <rect x="30" y="134" width="180" height="64" fill="#ffffff" stroke="#d0d0da" rx="7"/>
+  <text x="42" y="154" fill="#333" font-size="11" font-weight="700">مقارنة مباني البراءة</text>
+  <text x="42" y="170" fill="#777" font-size="10">الأنصاري vs الآخوند</text>
+  <rect x="42" y="180" width="50" height="12" fill="#fde68a" rx="4"/>
+  <text x="67" y="190" text-anchor="middle" fill="#92400e" font-size="9" font-weight="700">فكرة</text>
+
+  <rect x="30" y="206" width="180" height="52" fill="#ffffff" stroke="#d0d0da" rx="7"/>
+  <text x="42" y="226" fill="#333" font-size="11" font-weight="700">باب القطع ودوره</text>
+  <text x="42" y="242" fill="#777" font-size="10">تحليل نقدي</text>
+
+  <rect x="30" y="266" width="180" height="52" fill="#ffffff" stroke="#d0d0da" rx="7"/>
+  <text x="42" y="286" fill="#333" font-size="11" font-weight="700">المناقشة الكبرى</text>
+  <text x="42" y="302" fill="#777" font-size="10">الاستصحاب الحكمي</text>
+
+  <!-- Column 2: Reading -->
+  <rect x="233" y="86" width="200" height="430" fill="#dbeafe" rx="10"/>
+  <rect x="233" y="86" width="200" height="40" fill="#bfdbfe" rx="10"/>
+  <rect x="233" y="110" width="200" height="16" fill="#bfdbfe"/>
+  <text x="333" y="112" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">📚 قيد القراءة</text>
+  <rect x="401" y="93" width="22" height="22" fill="#93c5fd" rx="5"/>
+  <text x="412" y="109" text-anchor="middle" fill="#1d4ed8" font-size="11">2</text>
+
+  <rect x="243" y="134" width="180" height="80" fill="#ffffff" stroke="#bfdbfe" rx="7"/>
+  <text x="255" y="154" fill="#1d4ed8" font-size="11" font-weight="700">الفصل الأول: مباحث القطع</text>
+  <text x="255" y="170" fill="#777" font-size="10">ص 1-120</text>
+  <rect x="255" y="178" width="60" height="12" fill="#bfdbfe" rx="4"/>
+  <text x="285" y="188" text-anchor="middle" fill="#1d4ed8" font-size="9" font-weight="700">📅 Apr 30</text>
+
+  <rect x="243" y="222" width="180" height="64" fill="#ffffff" stroke="#bfdbfe" rx="7"/>
+  <text x="255" y="242" fill="#1d4ed8" font-size="11" font-weight="700">الفصل الثاني: الأمارات</text>
+  <text x="255" y="258" fill="#777" font-size="10">ص 121-280</text>
+  <rect x="255" y="266" width="70" height="12" fill="#bfdbfe" rx="4"/>
+  <text x="290" y="276" text-anchor="middle" fill="#1d4ed8" font-size="9" font-weight="700">📅 May 15</text>
+
+  <!-- Column 3: In Progress -->
+  <rect x="446" y="86" width="200" height="430" fill="#fef9c3" rx="10"/>
+  <rect x="446" y="86" width="200" height="40" fill="#fde68a" rx="10"/>
+  <rect x="446" y="110" width="200" height="16" fill="#fde68a"/>
+  <text x="546" y="112" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">📝 قيد التلخيص</text>
+
+  <rect x="456" y="134" width="180" height="90" fill="#ffffff" stroke="#fde68a" rx="7"/>
+  <text x="468" y="154" fill="#92400e" font-size="11" font-weight="700">مباحث الأصول العملية</text>
+  <text x="468" y="170" fill="#777" font-size="10">ص 680-890</text>
+  <rect x="468" y="178" width="140" height="6" fill="#e5e7eb" rx="3"/>
+  <rect x="468" y="178" width="84" height="6" fill="#10b981" rx="3"/>
+  <text x="538" y="196" text-anchor="middle" fill="#059669" font-size="9" font-weight="700">60%</text>
+
+  <!-- Column 4: Done -->
+  <rect x="659" y="86" width="220" height="430" fill="#dcfce7" rx="10"/>
+  <rect x="659" y="86" width="220" height="40" fill="#bbf7d0" rx="10"/>
+  <rect x="659" y="110" width="220" height="16" fill="#bbf7d0"/>
+  <text x="769" y="112" text-anchor="middle" fill="#166534" font-size="13" font-weight="700">✅ منجز</text>
+  <rect x="857" y="93" width="22" height="22" fill="#86efac" rx="5"/>
+  <text x="868" y="109" text-anchor="middle" fill="#166534" font-size="11">3</text>
+
+  <rect x="669" y="134" width="200" height="60" fill="#ffffff" stroke="#bbf7d0" rx="7"/>
+  <text x="681" y="156" fill="#166534" font-size="11" font-weight="700">المقدمة والتعريفات</text>
+  <text x="681" y="172" fill="#777" font-size="10">✓ منجز 2026-03-10</text>
+
+  <rect x="669" y="202" width="200" height="60" fill="#ffffff" stroke="#bbf7d0" rx="7"/>
+  <text x="681" y="224" fill="#166534" font-size="11" font-weight="700">باب الحجة في الفقه</text>
+  <text x="681" y="240" fill="#777" font-size="10">✓ منجز 2026-03-28</text>
+
+  <rect x="669" y="270" width="200" height="60" fill="#ffffff" stroke="#bbf7d0" rx="7"/>
+  <text x="681" y="292" fill="#166534" font-size="11" font-weight="700">مباحث القطع والظن</text>
+  <text x="681" y="308" fill="#777" font-size="10">✓ منجز 2026-04-15</text>
+
+  <!-- Annotation arrow -->
+  <line x1="340" y1="163" x2="380" y2="300" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="190" y="500" fill="#1d4ed8" font-size="12" font-weight="700">← اسحب البطاقة للعمود التالي</text>
+  <text x="190" y="516" fill="#666" font-size="11">كل بطاقة = ملاحظة حقيقية في Vault</text>
+</svg>
